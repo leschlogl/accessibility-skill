@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Início | Portal de Vila Clara</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="portal.js" defer></script>
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="barra">
+      <span class="marca">Portal de Vila Clara</span>
+      <button id="menu" type="button" aria-expanded="false" aria-controls="navegacao">Menu</button>
+      <nav id="navegacao" aria-label="Navegação principal">
+        <a href="#inicio" aria-current="page">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#solicitacoes">Minhas solicitações</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1 tabindex="-1">Início</h1>
+    <p id="descricao">Consulte os serviços municipais e acompanhe suas solicitações em Vila Clara.</p>
+    <details>
+      <summary>Sobre este portal</summary>
+      <p>Vila Clara é um município fictício. As informações deste portal são exemplos.</p>
+    </details>
+  </main>
+  <div id="sobreposicao" aria-hidden="true" hidden></div>
+</body>
+</html>

@@ -16,6 +16,6 @@ O desenho preliminar inclui C0–C4, desde o requisito funcional sem orientaçã
 - O arquivo local `CONTEXTO_TCC_ACESSIBILIDADE.md` preserva o planejamento anterior e os trabalhos correlatos já reunidos.
 - A cópia local da ABNT NBR 17225:2025 é material de consulta. O texto integral está disponível para consulta no portal da Câmara dos Deputados. [ABNT NBR 17225:2025](https://www2.camara.leg.br/a-camara/estruturaadm/gestao-na-camara-dos-deputados/responsabilidade-social-e-ambiental/acessibilidade/pdfs/ABNTNBR17225AcessibilidadeDigitalparaWeb.pdf)
 
-## Próximo passo — piloto da navegação
+## Piloto da navegação
 
-Implementar a navegação do portal fictício, verificar os cenários funcionais e aplicar a matriz de teclado e foco. Registrar as primeiras evidências e revisar as regras de avaliação que gerarem dúvida antes de ampliar o recorte. O estudo exploratório em um projeto real fica para depois da comparação controlada.
+O [portal de Vila Clara em React com Next.js](benchmark/navegacao-next/README.md) é a base candidata para as próximas funcionalidades. A [reexecução da calibração](docs/evidencias-navegacao-next.md) reúne as capturas e os resultados dessa versão. O [ensaio inicial](docs/evidencias-navegacao.md) documenta a implementação estática usada para calibrar a matriz. A próxima etapa é revisar a matriz à luz dessa calibração antes de ampliar o recorte. O estudo exploratório em um projeto real fica para depois da comparação controlada.

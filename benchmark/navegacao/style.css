@@ -1,0 +1,30 @@
+:root {
+  font: 1rem/1.5 system-ui, sans-serif;
+  color: #162d35;
+  background: #f2f7f6;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.cabecalho { background: #123b43; color: white; }
+.barra, main { max-width: 68rem; margin-inline: auto; padding: 1rem 1.5rem; }
+.barra { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.marca { font-weight: 750; }
+nav { display: flex; gap: .75rem; }
+nav a, button { display: inline-block; padding: .5rem .75rem; border-radius: .25rem; }
+nav a { color: inherit; }
+nav a[aria-current="page"] { background: #205660; }
+button { display: none; font: inherit; color: inherit; background: #205660; border: 1px solid currentColor; cursor: pointer; }
+:focus-visible { outline: 3px solid #aa370e; outline-offset: 3px; }
+.cabecalho :focus-visible { outline-color: #ffe294; }
+main { padding-block: 3rem; }
+h1 { margin-top: 0; font-size: clamp(2rem, 5vw, 3rem); }
+details { margin-top: 2rem; }
+summary { width: fit-content; cursor: pointer; }
+#sobreposicao { position: fixed; z-index: 1; background: #123b43; pointer-events: none; }
+
+@media (max-width: 44rem) {
+  .barra { flex-wrap: wrap; }
+  button { display: inline-block; }
+  nav { display: none; flex: 0 0 100%; flex-direction: column; align-items: flex-start; }
+  button[aria-expanded="true"] + nav { display: flex; }
+}
