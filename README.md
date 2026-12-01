@@ -11,11 +11,11 @@ O desenho preliminar inclui C0–C4, desde o requisito funcional sem orientaçã
 ## Documentos de trabalho
 
 - [DECISIONS.md](DECISIONS.md) registra decisões consolidadas, propostas, condições experimentais e pendências.
+- A [ficha de navegação responsiva](docs/ficha-navegacao-responsiva.md) descreve a primeira tarefa candidata do portal fictício e a verificação funcional.
+- A [matriz de teclado e foco](docs/matriz-teclado-foco.md) define as verificações de acessibilidade para o primeiro ensaio.
 - O arquivo local `CONTEXTO_TCC_ACESSIBILIDADE.md` preserva o planejamento anterior e os trabalhos correlatos já reunidos.
 - A cópia local da ABNT NBR 17225:2025 é material de consulta. O texto integral está disponível para consulta no portal da Câmara dos Deputados. [ABNT NBR 17225:2025](https://www2.camara.leg.br/a-camara/estruturaadm/gestao-na-camara-dos-deputados/responsabilidade-social-e-ambiental/acessibilidade/pdfs/ABNTNBR17225AcessibilidadeDigitalparaWeb.pdf)
 
-## Próximo passo — análise normativa
+## Próximo passo — piloto da navegação
 
-Começar pelo Anexo C da ABNT e conferir as correspondências na versão fixada da WCAG 2.2. Usar **teclado e foco** como primeiro recorte, pela relação direta com a funcionalidade de navegação responsiva. Para cada par ou grupo de itens, registrar o identificador e a seção de origem, a classificação ABNT ou o nível WCAG, a relação entre os itens, a aplicabilidade, as exceções, o método de verificação e a evidência esperada. Registrar também os itens sem correspondência confirmada. Redigir as regras de avaliação em linguagem própria.
-
-A primeira entrega técnica será uma amostra revisada desse mapeamento, que servirá de base para a matriz de avaliação e para a implementação das Skills. A revisão dos trabalhos correlatos e o piloto deverão subsidiar o congelamento do protocolo.
+Implementar a navegação do portal fictício, verificar os cenários funcionais e aplicar a matriz de teclado e foco. Registrar as primeiras evidências e revisar as regras de avaliação que gerarem dúvida antes de ampliar o recorte. O estudo exploratório em um projeto real fica para depois da comparação controlada.
