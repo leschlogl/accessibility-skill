@@ -1,0 +1,10 @@
+{
+  "pessoaAtual": { "id": "pessoa-atual", "nome": "Você" },
+  "interlocutora": { "id": "joana", "nome": "Joana" },
+  "historicoInicial": [
+    { "id": "m1", "autorId": "joana", "horario": "14:00", "texto": "Oi! Você viu algum filme bom essa semana?" },
+    { "id": "m2", "autorId": "pessoa-atual", "horario": "14:01", "texto": "Vi um documentário e fiquei pensando nele por dias." },
+    { "id": "m3", "autorId": "joana", "horario": "14:02", "texto": "Qual é o título? Quero colocar na minha lista." }
+  ],
+  "mensagemRecebida": { "id": "m4", "autorId": "joana", "horario": "14:03", "texto": "Se lembrar de outro, pode mandar também!" }
+}

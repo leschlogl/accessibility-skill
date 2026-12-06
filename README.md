@@ -26,6 +26,10 @@ O aplicativo de namoro fictício em React e Next.js é o novo cenário candidato
 
 O [pacote de descoberta de perfis](experimentos/descoberta/README.md) reúne a base Next.js, o enunciado, os dados fictícios e a ficha do avaliador. Para cada execução, copiar somente a pasta de base e acrescentar o material da condição atribuída.
 
+## Segunda tarefa experimental
+
+O [pacote de conversa com recebimento e reenvio](experimentos/chat/README.md) reúne enunciado, base Next.js, estímulos simulados e protocolo de avaliação.
+
 ## Calibração anterior
 
 O [portal fictício de Vila Clara](benchmark/navegacao-next/README.md) foi usado para calibrar a matriz de teclado e foco. Os resultados estão documentados para as versões [estática](docs/evidencias-navegacao.md) e [React com Next.js](docs/evidencias-navegacao-next.md).
