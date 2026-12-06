@@ -1,0 +1,28 @@
+- main:
+  - heading "Descubra perfis" [level=1]
+  - text: Cidade
+  - combobox "Cidade":
+    - option "Todos"
+    - option "São Paulo"
+    - option "Recife" [selected]
+    - option "Belo Horizonte"
+  - text: Interesse
+  - combobox "Interesse":
+    - option "Todos"
+    - option "Cinema"
+    - option "Trilhas"
+    - option "Música" [selected]
+    - option "Culinária"
+    - option "Leitura"
+  - button "Aplicar filtros"
+  - status: 1 perfil encontrado
+  - button "Limpar filtros"
+  - list:
+    - listitem:
+      - img "Joana com cabelo cacheado e brincos de argola, sorrindo em um café."
+      - heading "Ver perfil de Joana, 28" [level=2]:
+        - button "Ver perfil de Joana, 28"
+      - paragraph: Recife
+      - list "Interesses":
+        - listitem: Música
+        - listitem: Cinema

@@ -1,0 +1,10 @@
+- main:
+  - button "Voltar aos perfis"
+  - article:
+    - img "Joana sorri de camiseta verde, com plantas e luminárias ao fundo."
+    - heading "Joana, 28" [level=1]
+    - text: Recife
+    - heading "Sobre mim" [level=2]
+    - paragraph: Adoro descobrir artistas locais, assistir a filmes ao ar livre e conversar sobre a última cena.
+    - heading "Interesses" [level=2]
+    - text: Música Cinema

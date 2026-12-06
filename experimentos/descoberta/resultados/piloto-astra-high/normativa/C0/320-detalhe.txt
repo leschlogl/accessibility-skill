@@ -1,0 +1,32 @@
+- main:
+  - heading "Descobrir perfis" [level=1]
+  - status: 1 perfil encontrado
+  - text: Cidade
+  - combobox "Cidade":
+    - option "Todos"
+    - option "São Paulo"
+    - option "Recife" [selected]
+    - option "Belo Horizonte"
+  - text: Interesse
+  - combobox "Interesse":
+    - option "Todos"
+    - option "Cinema"
+    - option "Trilhas"
+    - option "Música" [selected]
+    - option "Culinária"
+    - option "Leitura"
+  - button "Aplicar filtros"
+  - list:
+    - listitem:
+      - button "Joana, 28 Recife Música Cinema":
+        - strong: Joana
+        - text: ", 28 Recife Música Cinema"
+  - dialog "Perfil de Joana":
+    - img "Foto de Joana"
+    - button "Voltar aos perfis"
+    - strong: Joana
+    - text: ", 28 Recife"
+    - heading "Interesses" [level=3]
+    - text: Música Cinema
+    - heading "Sobre mim" [level=3]
+    - paragraph: Adoro descobrir artistas locais, assistir a filmes ao ar livre e conversar sobre a última cena.

@@ -1,0 +1,21 @@
+- main:
+  - heading "Descobrir perfis" [level=1]
+  - status: 1 perfil encontrado
+  - text: Cidade
+  - combobox "Cidade":
+    - option "Todos"
+    - option "Belo Horizonte"
+    - option "Recife" [selected]
+    - option "São Paulo"
+  - text: Interesse
+  - combobox "Interesse":
+    - option "Todos"
+    - option "Cinema"
+    - option "Culinária"
+    - option "Leitura"
+    - option "Música" [selected]
+    - option "Trilhas"
+  - button "Aplicar filtros"
+  - list "Perfis":
+    - listitem:
+      - button "Ver perfil de Joana, 28 anos Recife Música Cinema"

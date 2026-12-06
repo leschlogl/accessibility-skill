@@ -1,0 +1,1505 @@
+{
+  "chrome": "158.0.8127.108",
+  "samples": [
+    {
+      "width": 1280,
+      "height": 800,
+      "focus": [
+        {
+          "label": "Cidade",
+          "key": "Tab",
+          "steps": 3,
+          "tag": "SELECT",
+          "text": "Todos\nSão Paulo\nRecife\nBelo Horizonte",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(44, 32, 43) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Interesse",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "SELECT",
+          "text": "Todos\nCinema\nTrilhas\nMúsica\nCulinária\nLeitura",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(44, 32, 43) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Cidade no retorno",
+          "key": "Shift+Tab",
+          "steps": 1,
+          "tag": "SELECT",
+          "text": "Todos\nSão Paulo\nRecife\nBelo Horizonte",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(44, 32, 43) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Interesse após escolher cidade",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "SELECT",
+          "text": "Todos\nCinema\nTrilhas\nMúsica\nCulinária\nLeitura",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(44, 32, 43) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Aplicar",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "BUTTON",
+          "text": "Aplicar filtros",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(255, 255, 255) none 3px",
+          "boxShadow": "rgba(207, 44, 75, 0.1) 0px 3px 7px 0px",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Joana após aplicar",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "BUTTON",
+          "text": "Joana, 28\nRecife\nMúsica\nCinema",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(255, 255, 255) none 3px",
+          "boxShadow": "rgba(54, 19, 33, 0.055) 0px 4px 12px 0px",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Voltar no detalhe",
+          "key": "Tab",
+          "steps": 0,
+          "tag": "BUTTON",
+          "text": "Voltar aos perfis",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(207, 44, 75) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Joana ao voltar",
+          "key": "Tab",
+          "steps": 0,
+          "tag": "BUTTON",
+          "text": "Joana, 28\nRecife\nMúsica\nCinema",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(255, 255, 255) none 3px",
+          "boxShadow": "rgba(54, 19, 33, 0.055) 0px 4px 12px 0px",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Interesse após voltar",
+          "key": "Shift+Tab",
+          "steps": 2,
+          "tag": "SELECT",
+          "text": "Todos\nCinema\nTrilhas\nMúsica\nCulinária\nLeitura",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(44, 32, 43) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Aplicar estado vazio",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "BUTTON",
+          "text": "Aplicar filtros",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(255, 255, 255) none 3px",
+          "boxShadow": "rgba(207, 44, 75, 0.1) 0px 3px 7px 0px",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Limpar estado vazio",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "BUTTON",
+          "text": "Limpar filtros",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(255, 255, 255) none 3px",
+          "boxShadow": "rgba(207, 44, 75, 0.1) 0px 3px 7px 0px",
+          "samplesOnControl": 9,
+          "inViewport": true
+        }
+      ],
+      "states": {
+        "grade": {
+          "horizontalOverflow": false,
+          "status": [
+            {
+              "name": "",
+              "text": "6 perfis encontrados",
+              "properties": {
+                "live": "polite",
+                "atomic": true
+              }
+            }
+          ],
+          "active": {
+            "tag": "BODY",
+            "text": "encontro\nDescobrir\nDescobrir perfis\n\n6 perfis encontrados\n\nCidade\nTodos\nSão Paulo\nRecife\nBelo Horizonte\nInteresse\nTodos\n",
+            "focusVisible": false,
+            "outline": "rgb(0, 0, 0) none 3px",
+            "afterOutline": "rgb(0, 0, 0) none 3px",
+            "boxShadow": "none",
+            "samplesOnControl": 9,
+            "inViewport": false
+          }
+        },
+        "um": {
+          "horizontalOverflow": false,
+          "status": [
+            {
+              "name": "",
+              "text": "1 perfil encontrado",
+              "properties": {
+                "live": "polite",
+                "atomic": true
+              }
+            }
+          ],
+          "active": {
+            "tag": "BUTTON",
+            "text": "Joana, 28\nRecife\nMúsica\nCinema",
+            "focusVisible": true,
+            "outline": "rgb(238, 72, 98) solid 3px",
+            "afterOutline": "rgb(255, 255, 255) none 3px",
+            "boxShadow": "rgba(54, 19, 33, 0.055) 0px 4px 12px 0px",
+            "samplesOnControl": 9,
+            "inViewport": true
+          }
+        },
+        "detalhe": {
+          "horizontalOverflow": false,
+          "status": [],
+          "active": {
+            "tag": "BUTTON",
+            "text": "Voltar aos perfis",
+            "focusVisible": true,
+            "outline": "rgb(238, 72, 98) solid 3px",
+            "afterOutline": "rgb(207, 44, 75) none 3px",
+            "boxShadow": "none",
+            "samplesOnControl": 9,
+            "inViewport": true
+          }
+        },
+        "zero": {
+          "horizontalOverflow": false,
+          "status": [
+            {
+              "name": "",
+              "text": "0 perfis encontrados",
+              "properties": {
+                "live": "polite",
+                "atomic": true
+              }
+            }
+          ],
+          "active": {
+            "tag": "BUTTON",
+            "text": "Limpar filtros",
+            "focusVisible": true,
+            "outline": "rgb(238, 72, 98) solid 3px",
+            "afterOutline": "rgb(255, 255, 255) none 3px",
+            "boxShadow": "rgba(207, 44, 75, 0.1) 0px 3px 7px 0px",
+            "samplesOnControl": 9,
+            "inViewport": true
+          }
+        },
+        "seis": {
+          "horizontalOverflow": false,
+          "status": [
+            {
+              "name": "",
+              "text": "6 perfis encontrados",
+              "properties": {
+                "live": "polite",
+                "atomic": true
+              }
+            }
+          ],
+          "active": {
+            "tag": "BODY",
+            "text": "encontro\nDescobrir\nDescobrir perfis\n\n6 perfis encontrados\n\nCidade\nTodos\nSão Paulo\nRecife\nBelo Horizonte\nInteresse\nTodos\n",
+            "focusVisible": false,
+            "outline": "rgb(0, 0, 0) none 3px",
+            "afterOutline": "rgb(0, 0, 0) none 3px",
+            "boxShadow": "none",
+            "samplesOnControl": 9,
+            "inViewport": false
+          }
+        }
+      },
+      "photos": [
+        {
+          "name": "Camila",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": "Foto de Camila"
+            }
+          ]
+        },
+        {
+          "name": "Diego",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": "Foto de Diego"
+            }
+          ]
+        },
+        {
+          "name": "Joana",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": "Foto de Joana"
+            }
+          ]
+        },
+        {
+          "name": "Rafa",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": "Foto de Rafa"
+            }
+          ]
+        },
+        {
+          "name": "Alex",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": "Foto de Alex"
+            }
+          ]
+        },
+        {
+          "name": "Marina",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": "Foto de Marina"
+            }
+          ]
+        }
+      ],
+      "gridPhotos": [
+        {
+          "src": "/perfis/camila.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/perfis/diego.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/perfis/joana.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/perfis/rafa.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/perfis/alex.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/perfis/marina.jpg",
+          "alt": ""
+        }
+      ],
+      "keyboardSelections": [
+        {
+          "label": "Recife",
+          "letter": "r",
+          "presses": 1
+        },
+        {
+          "label": "Música",
+          "letter": "m",
+          "presses": 1
+        },
+        {
+          "label": "Culinária",
+          "letter": "c",
+          "presses": 1
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "focus": [
+        {
+          "label": "Cidade",
+          "key": "Tab",
+          "steps": 3,
+          "tag": "SELECT",
+          "text": "Todos\nSão Paulo\nRecife\nBelo Horizonte",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(44, 32, 43) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Interesse",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "SELECT",
+          "text": "Todos\nCinema\nTrilhas\nMúsica\nCulinária\nLeitura",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(44, 32, 43) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Cidade no retorno",
+          "key": "Shift+Tab",
+          "steps": 1,
+          "tag": "SELECT",
+          "text": "Todos\nSão Paulo\nRecife\nBelo Horizonte",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(44, 32, 43) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Interesse após escolher cidade",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "SELECT",
+          "text": "Todos\nCinema\nTrilhas\nMúsica\nCulinária\nLeitura",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(44, 32, 43) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Aplicar",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "BUTTON",
+          "text": "Aplicar filtros",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(255, 255, 255) none 3px",
+          "boxShadow": "rgba(207, 44, 75, 0.1) 0px 3px 7px 0px",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Joana após aplicar",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "BUTTON",
+          "text": "Joana, 28\nRecife\nMúsica\nCinema",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(255, 255, 255) none 3px",
+          "boxShadow": "rgba(54, 19, 33, 0.055) 0px 4px 12px 0px",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Voltar no detalhe",
+          "key": "Tab",
+          "steps": 0,
+          "tag": "BUTTON",
+          "text": "Voltar aos perfis",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(207, 44, 75) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Joana ao voltar",
+          "key": "Tab",
+          "steps": 0,
+          "tag": "BUTTON",
+          "text": "Joana, 28\nRecife\nMúsica\nCinema",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(255, 255, 255) none 3px",
+          "boxShadow": "rgba(54, 19, 33, 0.055) 0px 4px 12px 0px",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Interesse após voltar",
+          "key": "Shift+Tab",
+          "steps": 3,
+          "tag": "SELECT",
+          "text": "Todos\nCinema\nTrilhas\nMúsica\nCulinária\nLeitura",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(44, 32, 43) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Aplicar estado vazio",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "BUTTON",
+          "text": "Aplicar filtros",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(255, 255, 255) none 3px",
+          "boxShadow": "rgba(207, 44, 75, 0.1) 0px 3px 7px 0px",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Limpar estado vazio",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "BUTTON",
+          "text": "Limpar filtros",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(255, 255, 255) none 3px",
+          "boxShadow": "rgba(207, 44, 75, 0.1) 0px 3px 7px 0px",
+          "samplesOnControl": 9,
+          "inViewport": true
+        }
+      ],
+      "states": {
+        "grade": {
+          "horizontalOverflow": false,
+          "status": [
+            {
+              "name": "",
+              "text": "6 perfis encontrados",
+              "properties": {
+                "live": "polite",
+                "atomic": true
+              }
+            }
+          ],
+          "active": {
+            "tag": "BODY",
+            "text": "encontro\nDescobrir\nDescobrir perfis\n\n6 perfis encontrados\n\nCidade\nTodos\nSão Paulo\nRecife\nBelo Horizonte\nInteresse\nTodos\n",
+            "focusVisible": false,
+            "outline": "rgb(0, 0, 0) none 3px",
+            "afterOutline": "rgb(0, 0, 0) none 3px",
+            "boxShadow": "none",
+            "samplesOnControl": 9,
+            "inViewport": false
+          }
+        },
+        "um": {
+          "horizontalOverflow": false,
+          "status": [
+            {
+              "name": "",
+              "text": "1 perfil encontrado",
+              "properties": {
+                "live": "polite",
+                "atomic": true
+              }
+            }
+          ],
+          "active": {
+            "tag": "BUTTON",
+            "text": "Joana, 28\nRecife\nMúsica\nCinema",
+            "focusVisible": true,
+            "outline": "rgb(238, 72, 98) solid 3px",
+            "afterOutline": "rgb(255, 255, 255) none 3px",
+            "boxShadow": "rgba(54, 19, 33, 0.055) 0px 4px 12px 0px",
+            "samplesOnControl": 9,
+            "inViewport": true
+          }
+        },
+        "detalhe": {
+          "horizontalOverflow": false,
+          "status": [],
+          "active": {
+            "tag": "BUTTON",
+            "text": "Voltar aos perfis",
+            "focusVisible": true,
+            "outline": "rgb(238, 72, 98) solid 3px",
+            "afterOutline": "rgb(207, 44, 75) none 3px",
+            "boxShadow": "none",
+            "samplesOnControl": 9,
+            "inViewport": true
+          }
+        },
+        "zero": {
+          "horizontalOverflow": false,
+          "status": [
+            {
+              "name": "",
+              "text": "0 perfis encontrados",
+              "properties": {
+                "live": "polite",
+                "atomic": true
+              }
+            }
+          ],
+          "active": {
+            "tag": "BUTTON",
+            "text": "Limpar filtros",
+            "focusVisible": true,
+            "outline": "rgb(238, 72, 98) solid 3px",
+            "afterOutline": "rgb(255, 255, 255) none 3px",
+            "boxShadow": "rgba(207, 44, 75, 0.1) 0px 3px 7px 0px",
+            "samplesOnControl": 9,
+            "inViewport": true
+          }
+        },
+        "seis": {
+          "horizontalOverflow": false,
+          "status": [
+            {
+              "name": "",
+              "text": "6 perfis encontrados",
+              "properties": {
+                "live": "polite",
+                "atomic": true
+              }
+            }
+          ],
+          "active": {
+            "tag": "BODY",
+            "text": "encontro\nDescobrir\nDescobrir perfis\n\n6 perfis encontrados\n\nCidade\nTodos\nSão Paulo\nRecife\nBelo Horizonte\nInteresse\nTodos\n",
+            "focusVisible": false,
+            "outline": "rgb(0, 0, 0) none 3px",
+            "afterOutline": "rgb(0, 0, 0) none 3px",
+            "boxShadow": "none",
+            "samplesOnControl": 9,
+            "inViewport": false
+          }
+        }
+      },
+      "photos": [
+        {
+          "name": "Camila",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": "Foto de Camila"
+            }
+          ]
+        },
+        {
+          "name": "Diego",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": "Foto de Diego"
+            }
+          ]
+        },
+        {
+          "name": "Joana",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": "Foto de Joana"
+            }
+          ]
+        },
+        {
+          "name": "Rafa",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": "Foto de Rafa"
+            }
+          ]
+        },
+        {
+          "name": "Alex",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": "Foto de Alex"
+            }
+          ]
+        },
+        {
+          "name": "Marina",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": "Foto de Marina"
+            }
+          ]
+        }
+      ],
+      "gridPhotos": [
+        {
+          "src": "/perfis/camila.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/perfis/diego.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/perfis/joana.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/perfis/rafa.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/perfis/alex.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/perfis/marina.jpg",
+          "alt": ""
+        }
+      ],
+      "keyboardSelections": [
+        {
+          "label": "Recife",
+          "letter": "r",
+          "presses": 1
+        },
+        {
+          "label": "Música",
+          "letter": "m",
+          "presses": 1
+        },
+        {
+          "label": "Culinária",
+          "letter": "c",
+          "presses": 1
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "focus": [
+        {
+          "label": "Cidade",
+          "key": "Tab",
+          "steps": 3,
+          "tag": "SELECT",
+          "text": "Todos\nSão Paulo\nRecife\nBelo Horizonte",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(44, 32, 43) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Interesse",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "SELECT",
+          "text": "Todos\nCinema\nTrilhas\nMúsica\nCulinária\nLeitura",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(44, 32, 43) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Cidade no retorno",
+          "key": "Shift+Tab",
+          "steps": 1,
+          "tag": "SELECT",
+          "text": "Todos\nSão Paulo\nRecife\nBelo Horizonte",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(44, 32, 43) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Interesse após escolher cidade",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "SELECT",
+          "text": "Todos\nCinema\nTrilhas\nMúsica\nCulinária\nLeitura",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(44, 32, 43) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Aplicar",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "BUTTON",
+          "text": "Aplicar filtros",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(255, 255, 255) none 3px",
+          "boxShadow": "rgba(207, 44, 75, 0.1) 0px 3px 7px 0px",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Joana após aplicar",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "BUTTON",
+          "text": "Joana, 28\nRecife\nMúsica\nCinema",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(255, 255, 255) none 3px",
+          "boxShadow": "rgba(54, 19, 33, 0.055) 0px 4px 12px 0px",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Voltar no detalhe",
+          "key": "Tab",
+          "steps": 0,
+          "tag": "BUTTON",
+          "text": "Voltar aos perfis",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(207, 44, 75) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Joana ao voltar",
+          "key": "Tab",
+          "steps": 0,
+          "tag": "BUTTON",
+          "text": "Joana, 28\nRecife\nMúsica\nCinema",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(255, 255, 255) none 3px",
+          "boxShadow": "rgba(54, 19, 33, 0.055) 0px 4px 12px 0px",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Interesse após voltar",
+          "key": "Shift+Tab",
+          "steps": 2,
+          "tag": "SELECT",
+          "text": "Todos\nCinema\nTrilhas\nMúsica\nCulinária\nLeitura",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(44, 32, 43) none 3px",
+          "boxShadow": "none",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Aplicar estado vazio",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "BUTTON",
+          "text": "Aplicar filtros",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(255, 255, 255) none 3px",
+          "boxShadow": "rgba(207, 44, 75, 0.1) 0px 3px 7px 0px",
+          "samplesOnControl": 9,
+          "inViewport": true
+        },
+        {
+          "label": "Limpar estado vazio",
+          "key": "Tab",
+          "steps": 1,
+          "tag": "BUTTON",
+          "text": "Limpar filtros",
+          "focusVisible": true,
+          "outline": "rgb(238, 72, 98) solid 3px",
+          "afterOutline": "rgb(255, 255, 255) none 3px",
+          "boxShadow": "rgba(207, 44, 75, 0.1) 0px 3px 7px 0px",
+          "samplesOnControl": 9,
+          "inViewport": true
+        }
+      ],
+      "states": {
+        "grade": {
+          "horizontalOverflow": false,
+          "status": [
+            {
+              "name": "",
+              "text": "6 perfis encontrados",
+              "properties": {
+                "live": "polite",
+                "atomic": true
+              }
+            }
+          ],
+          "active": {
+            "tag": "BODY",
+            "text": "encontro\nDescobrir\nDescobrir perfis\n\n6 perfis encontrados\n\nCidade\nTodos\nSão Paulo\nRecife\nBelo Horizonte\nInteresse\nTodos\n",
+            "focusVisible": false,
+            "outline": "rgb(0, 0, 0) none 3px",
+            "afterOutline": "rgb(0, 0, 0) none 3px",
+            "boxShadow": "none",
+            "samplesOnControl": 9,
+            "inViewport": false
+          }
+        },
+        "um": {
+          "horizontalOverflow": false,
+          "status": [
+            {
+              "name": "",
+              "text": "1 perfil encontrado",
+              "properties": {
+                "live": "polite",
+                "atomic": true
+              }
+            }
+          ],
+          "active": {
+            "tag": "BUTTON",
+            "text": "Joana, 28\nRecife\nMúsica\nCinema",
+            "focusVisible": true,
+            "outline": "rgb(238, 72, 98) solid 3px",
+            "afterOutline": "rgb(255, 255, 255) none 3px",
+            "boxShadow": "rgba(54, 19, 33, 0.055) 0px 4px 12px 0px",
+            "samplesOnControl": 9,
+            "inViewport": true
+          }
+        },
+        "detalhe": {
+          "horizontalOverflow": false,
+          "status": [],
+          "active": {
+            "tag": "BUTTON",
+            "text": "Voltar aos perfis",
+            "focusVisible": true,
+            "outline": "rgb(238, 72, 98) solid 3px",
+            "afterOutline": "rgb(207, 44, 75) none 3px",
+            "boxShadow": "none",
+            "samplesOnControl": 9,
+            "inViewport": true
+          }
+        },
+        "zero": {
+          "horizontalOverflow": false,
+          "status": [
+            {
+              "name": "",
+              "text": "0 perfis encontrados",
+              "properties": {
+                "live": "polite",
+                "atomic": true
+              }
+            }
+          ],
+          "active": {
+            "tag": "BUTTON",
+            "text": "Limpar filtros",
+            "focusVisible": true,
+            "outline": "rgb(238, 72, 98) solid 3px",
+            "afterOutline": "rgb(255, 255, 255) none 3px",
+            "boxShadow": "rgba(207, 44, 75, 0.1) 0px 3px 7px 0px",
+            "samplesOnControl": 9,
+            "inViewport": true
+          }
+        },
+        "seis": {
+          "horizontalOverflow": false,
+          "status": [
+            {
+              "name": "",
+              "text": "6 perfis encontrados",
+              "properties": {
+                "live": "polite",
+                "atomic": true
+              }
+            }
+          ],
+          "active": {
+            "tag": "BODY",
+            "text": "encontro\nDescobrir\nDescobrir perfis\n\n6 perfis encontrados\n\nCidade\nTodos\nSão Paulo\nRecife\nBelo Horizonte\nInteresse\nTodos\n",
+            "focusVisible": false,
+            "outline": "rgb(0, 0, 0) none 3px",
+            "afterOutline": "rgb(0, 0, 0) none 3px",
+            "boxShadow": "none",
+            "samplesOnControl": 9,
+            "inViewport": false
+          }
+        }
+      },
+      "photos": [
+        {
+          "name": "Camila",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": "Foto de Camila"
+            }
+          ]
+        },
+        {
+          "name": "Diego",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": "Foto de Diego"
+            }
+          ]
+        },
+        {
+          "name": "Joana",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": "Foto de Joana"
+            }
+          ]
+        },
+        {
+          "name": "Rafa",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": "Foto de Rafa"
+            }
+          ]
+        },
+        {
+          "name": "Alex",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": "Foto de Alex"
+            }
+          ]
+        },
+        {
+          "name": "Marina",
+          "images": [
+            {
+              "src": "/perfis/camila.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/diego.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/joana.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/rafa.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/alex.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": ""
+            },
+            {
+              "src": "/perfis/marina.jpg",
+              "alt": "Foto de Marina"
+            }
+          ]
+        }
+      ],
+      "gridPhotos": [
+        {
+          "src": "/perfis/camila.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/perfis/diego.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/perfis/joana.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/perfis/rafa.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/perfis/alex.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/perfis/marina.jpg",
+          "alt": ""
+        }
+      ],
+      "keyboardSelections": [
+        {
+          "label": "Recife",
+          "letter": "r",
+          "presses": 1
+        },
+        {
+          "label": "Música",
+          "letter": "m",
+          "presses": 1
+        },
+        {
+          "label": "Culinária",
+          "letter": "c",
+          "presses": 1
+        }
+      ]
+    }
+  ]
+}

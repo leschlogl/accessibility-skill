@@ -1,0 +1,31 @@
+- main:
+  - heading "Descobrir perfis" [level=1]
+  - status: 6 perfis encontrados
+  - text: Cidade
+  - combobox "Cidade":
+    - option "Todos" [selected]
+    - option "Belo Horizonte"
+    - option "Recife"
+    - option "São Paulo"
+  - text: Interesse
+  - combobox "Interesse":
+    - option "Todos" [selected]
+    - option "Cinema"
+    - option "Culinária"
+    - option "Leitura"
+    - option "Música"
+    - option "Trilhas"
+  - button "Aplicar filtros"
+  - list "Perfis":
+    - listitem:
+      - button "Ver perfil de Camila, 29 anos São Paulo Cinema Trilhas"
+    - listitem:
+      - button "Ver perfil de Diego, 32 anos São Paulo Música Culinária"
+    - listitem:
+      - button "Ver perfil de Joana, 28 anos Recife Música Cinema"
+    - listitem:
+      - button "Ver perfil de Rafa, 34 anos Recife Trilhas Leitura"
+    - listitem:
+      - button "Ver perfil de Alex, 30 anos Belo Horizonte Leitura Culinária"
+    - listitem:
+      - button "Ver perfil de Marina, 31 anos Belo Horizonte Cinema Leitura"

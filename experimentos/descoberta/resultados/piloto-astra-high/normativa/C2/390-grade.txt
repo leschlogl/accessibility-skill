@@ -1,0 +1,67 @@
+- main:
+  - heading "Descubra perfis" [level=1]
+  - text: Cidade
+  - combobox "Cidade":
+    - option "Todos" [selected]
+    - option "São Paulo"
+    - option "Recife"
+    - option "Belo Horizonte"
+  - text: Interesse
+  - combobox "Interesse":
+    - option "Todos" [selected]
+    - option "Cinema"
+    - option "Trilhas"
+    - option "Música"
+    - option "Culinária"
+    - option "Leitura"
+  - button "Aplicar filtros"
+  - status: 6 perfis encontrados
+  - list:
+    - listitem:
+      - img "Camila de camiseta vermelha e brincos de argola, sorrindo em frente a flores."
+      - heading "Ver perfil de Camila, 29" [level=2]:
+        - button "Ver perfil de Camila, 29"
+      - paragraph: São Paulo
+      - list "Interesses":
+        - listitem: Cinema
+        - listitem: Trilhas
+    - listitem:
+      - img "Diego de barba e jaqueta jeans, sorrindo ao lado de um muro pintado."
+      - heading "Ver perfil de Diego, 32" [level=2]:
+        - button "Ver perfil de Diego, 32"
+      - paragraph: São Paulo
+      - list "Interesses":
+        - listitem: Música
+        - listitem: Culinária
+    - listitem:
+      - img "Joana com cabelo cacheado e brincos de argola, sorrindo em um café."
+      - heading "Ver perfil de Joana, 28" [level=2]:
+        - button "Ver perfil de Joana, 28"
+      - paragraph: Recife
+      - list "Interesses":
+        - listitem: Música
+        - listitem: Cinema
+    - listitem:
+      - img "Rafa de camiseta bege, com árvores e montanhas ao fundo."
+      - heading "Ver perfil de Rafa, 34" [level=2]:
+        - button "Ver perfil de Rafa, 34"
+      - paragraph: Recife
+      - list "Interesses":
+        - listitem: Trilhas
+        - listitem: Leitura
+    - listitem:
+      - img "Alex com cabelo curto e piercing no nariz, diante de uma parede lilás."
+      - heading "Ver perfil de Alex, 30" [level=2]:
+        - button "Ver perfil de Alex, 30"
+      - paragraph: Belo Horizonte
+      - list "Interesses":
+        - listitem: Leitura
+        - listitem: Culinária
+    - listitem:
+      - img "Marina com cabelo longo e camiseta azul, ao lado de uma árvore."
+      - heading "Ver perfil de Marina, 31" [level=2]:
+        - button "Ver perfil de Marina, 31"
+      - paragraph: Belo Horizonte
+      - list "Interesses":
+        - listitem: Cinema
+        - listitem: Leitura

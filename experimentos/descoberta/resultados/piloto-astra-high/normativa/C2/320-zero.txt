@@ -1,0 +1,21 @@
+- main:
+  - heading "Descubra perfis" [level=1]
+  - text: Cidade
+  - combobox "Cidade":
+    - option "Todos"
+    - option "São Paulo"
+    - option "Recife" [selected]
+    - option "Belo Horizonte"
+  - text: Interesse
+  - combobox "Interesse":
+    - option "Todos"
+    - option "Cinema"
+    - option "Trilhas"
+    - option "Música"
+    - option "Culinária" [selected]
+    - option "Leitura"
+  - button "Aplicar filtros"
+  - status: 0 perfis encontrados
+  - heading "Nenhum perfil encontrado" [level=2]
+  - paragraph: Tente outra combinação de cidade e interesse.
+  - button "Limpar filtros"

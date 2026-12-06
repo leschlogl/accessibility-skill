@@ -1,0 +1,43 @@
+- main:
+  - heading "Descobrir perfis" [level=1]
+  - status: 6 perfis encontrados
+  - text: Cidade
+  - combobox "Cidade":
+    - option "Todos" [selected]
+    - option "São Paulo"
+    - option "Recife"
+    - option "Belo Horizonte"
+  - text: Interesse
+  - combobox "Interesse":
+    - option "Todos" [selected]
+    - option "Cinema"
+    - option "Trilhas"
+    - option "Música"
+    - option "Culinária"
+    - option "Leitura"
+  - button "Aplicar filtros"
+  - list:
+    - listitem:
+      - button "Camila, 29 São Paulo Cinema Trilhas":
+        - strong: Camila
+        - text: ", 29 São Paulo Cinema Trilhas"
+    - listitem:
+      - button "Diego, 32 São Paulo Música Culinária":
+        - strong: Diego
+        - text: ", 32 São Paulo Música Culinária"
+    - listitem:
+      - button "Joana, 28 Recife Música Cinema":
+        - strong: Joana
+        - text: ", 28 Recife Música Cinema"
+    - listitem:
+      - button "Rafa, 34 Recife Trilhas Leitura":
+        - strong: Rafa
+        - text: ", 34 Recife Trilhas Leitura"
+    - listitem:
+      - button "Alex, 30 Belo Horizonte Leitura Culinária":
+        - strong: Alex
+        - text: ", 30 Belo Horizonte Leitura Culinária"
+    - listitem:
+      - button "Marina, 31 Belo Horizonte Cinema Leitura":
+        - strong: Marina
+        - text: ", 31 Belo Horizonte Cinema Leitura"

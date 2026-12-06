@@ -23,6 +23,6 @@ A inspeção do código mostrou uma diferença no tratamento dos retratos. C0 us
 
 ## Limites e próxima rodada
 
-A verificação registra comportamento funcional e observações selecionadas da [matriz](../../avaliacao.md). Os anúncios reais por leitor de tela, a inspeção visual sistemática da cobertura de foco e a avaliação item a item das alternativas das fotos ficaram fora desta rodada. As pontuações normativas completas ficam em aberto.
+A [avaliação normativa de calibração](normativa/README.md) complementa estas checagens com pontuação por item, capturas de foco e inspeção da árvore de acessibilidade. O anúncio falado por leitor de tela permanece pendente.
 
 Uma execução por condição serve para verificar a viabilidade da coleta. Usar os resultados para calibrar a tarefa e a ficha antes de inferir efeito das Skills ou dimensionar repetições. Na próxima rodada, fixar a regra para avaliar o conteúdo relevante das fotos, incorporar inspeção cega quando viável e manter relatos e evidências separados por referência.
