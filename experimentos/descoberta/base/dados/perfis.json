@@ -1,0 +1,74 @@
+[
+  {
+    "id": "camila",
+    "name": "Camila",
+    "age": 29,
+    "city": "São Paulo",
+    "interests": [
+      "Cinema",
+      "Trilhas"
+    ],
+    "bio": "Entre uma sessão de cinema e uma trilha no fim de semana, sempre sobra tempo para um bom café.",
+    "photo": "/perfis/camila.jpg"
+  },
+  {
+    "id": "diego",
+    "name": "Diego",
+    "age": 32,
+    "city": "São Paulo",
+    "interests": [
+      "Música",
+      "Culinária"
+    ],
+    "bio": "Gosto de montar playlists e testar receitas com amigos. Minha especialidade muda toda semana.",
+    "photo": "/perfis/diego.jpg"
+  },
+  {
+    "id": "joana",
+    "name": "Joana",
+    "age": 28,
+    "city": "Recife",
+    "interests": [
+      "Música",
+      "Cinema"
+    ],
+    "bio": "Adoro descobrir artistas locais, assistir a filmes ao ar livre e conversar sobre a última cena.",
+    "photo": "/perfis/joana.jpg"
+  },
+  {
+    "id": "rafa",
+    "name": "Rafa",
+    "age": 34,
+    "city": "Recife",
+    "interests": [
+      "Trilhas",
+      "Leitura"
+    ],
+    "bio": "Costumo levar um livro na mochila, até quando a ideia é só caminhar um pouco.",
+    "photo": "/perfis/rafa.jpg"
+  },
+  {
+    "id": "alex",
+    "name": "Alex",
+    "age": 30,
+    "city": "Belo Horizonte",
+    "interests": [
+      "Leitura",
+      "Culinária"
+    ],
+    "bio": "Divido meu tempo entre livrarias de bairro e receitas que começo a preparar sem medir nada.",
+    "photo": "/perfis/alex.jpg"
+  },
+  {
+    "id": "marina",
+    "name": "Marina",
+    "age": 31,
+    "city": "Belo Horizonte",
+    "interests": [
+      "Cinema",
+      "Leitura"
+    ],
+    "bio": "Gosto de histórias que ficam na cabeça por dias e de tardes sem pressa ao ar livre.",
+    "photo": "/perfis/marina.jpg"
+  }
+]
