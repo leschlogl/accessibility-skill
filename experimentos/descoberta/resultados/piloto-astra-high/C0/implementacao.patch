@@ -1,0 +1,521 @@
+--- /dev/null
++++ b/app/globals.css
+@@ -0,0 +1,262 @@
++* { box-sizing: border-box; }
++body, h1, h2, h3, p, ul { margin: 0; }
++body {
++  font-family: "Avenir Next", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
++  -webkit-font-smoothing: antialiased;
++}
++body:has(dialog[open]) { overflow: hidden; }
++button, select { font: inherit; color: inherit; cursor: pointer; }
++button { padding: 0; border: 0; background: none; }
++button, a, select { -webkit-tap-highlight-color: transparent; }
++:focus-visible { outline: 3px solid var(--acento); outline-offset: 4px; }
++svg { flex-shrink: 0; }
++
++.app {
++  --fundo: #fcf9f8;
++  --papel: #fff;
++  --texto: #2c202b;
++  --secundario: #746972;
++  --linha: #e5dfe0;
++  --acento: #ee4862;
++  --destaque: #cf2c4b;
++  --suave: #fff0f2;
++  min-height: 100vh;
++  color: var(--texto);
++  background: var(--fundo);
++}
++.escuro {
++  color-scheme: dark;
++  --fundo: #1c171d;
++  --papel: #282229;
++  --texto: #fff8fa;
++  --secundario: #c6b9c3;
++  --linha: #493e47;
++  --acento: #ff758a;
++  --destaque: #ff92a3;
++  --suave: #442730;
++}
++.container { width: min(1120px, 90%); margin-inline: auto; }
++
++header { background: var(--papel); border-bottom: 1px solid var(--linha); }
++.barra, .marca, nav, nav a, .tema, .titulo, .acao, .voltar, .cidade, .interesse, .abrir {
++  display: flex;
++  align-items: center;
++}
++.barra { height: 76px; justify-content: space-between; }
++.marca { gap: 8px; font-size: 30px; font-weight: 800; letter-spacing: -1.8px; }
++.marca svg, h1 svg, .campo svg:first-child, .vazio > svg { color: var(--acento); }
++nav { height: 100%; gap: 34px; }
++nav a {
++  height: 100%;
++  position: relative;
++  gap: 8px;
++  font-size: 15px;
++  font-weight: 650;
++  color: var(--destaque);
++  text-decoration: none;
++}
++nav a::after {
++  content: "";
++  position: absolute;
++  inset: auto 0 -1px;
++  height: 3px;
++  background: var(--acento);
++  border-radius: 3px;
++}
++.tema {
++  width: 40px;
++  height: 40px;
++  justify-content: center;
++  border: 1px solid var(--linha);
++  border-radius: 50%;
++}
++.tema:hover { background: var(--suave); color: var(--destaque); }
++
++main { padding-block: 40px 64px; }
++.titulo { justify-content: space-between; gap: 10px; margin-bottom: 26px; }
++h1 {
++  font-size: clamp(36px, 4vw, 46px);
++  line-height: 1.15;
++  letter-spacing: -.055em;
++  font-weight: 750;
++}
++h1 svg { vertical-align: top; margin: -4px 0 0 6px; width: .74em; height: .74em; }
++.titulo p { color: var(--secundario); font-weight: 500; font-size: 15px; }
++form {
++  display: grid;
++  grid-template-columns: 1fr 1fr auto;
++  align-items: end;
++  gap: 20px;
++  margin-bottom: 32px;
++}
++label { font-size: 14px; font-weight: 650; min-width: 0; }
++.campo { position: relative; display: block; margin-top: 8px; }
++.campo svg { position: absolute; top: 50%; transform: translateY(-50%); pointer-events: none; }
++.campo svg:first-child { left: 16px; }
++.campo svg:last-child { right: 16px; }
++select, .acao { height: 50px; border-radius: 13px; font-size: 16px; }
++select {
++  width: 100%;
++  appearance: none;
++  border: 1px solid var(--linha);
++  padding: 0 44px 0 48px;
++  font-weight: 450;
++  background: var(--papel);
++}
++select:hover { border-color: var(--acento); }
++.acao {
++  justify-content: center;
++  gap: 10px;
++  padding-inline: 32px;
++  color: white;
++  font-weight: 650;
++  background: #df3653;
++  box-shadow: 0 3px 7px #cf2c4b1a;
++  transition: background .18s;
++}
++.acao:hover { background: #c62644; }
++
++.grade {
++  display: grid;
++  grid-template-columns: repeat(3, minmax(0, 1fr));
++  gap: 24px;
++  list-style: none;
++  padding: 0;
++}
++.cartao {
++  display: flex;
++  flex-direction: column;
++  align-items: flex-start;
++  justify-content: flex-end;
++  width: 100%;
++  aspect-ratio: 1 / 1.12;
++  isolation: isolate;
++  position: relative;
++  overflow: hidden;
++  border-radius: 22px;
++  text-align: left;
++  padding: 24px;
++  color: white;
++  background: #3c3236;
++  box-shadow: 0 4px 12px #3613210e;
++}
++.cartao img, .cartao::before {
++  position: absolute;
++  inset: 0;
++  width: 100%;
++  height: 100%;
++}
++.cartao img { object-fit: cover; z-index: -2; transition: transform .35s; }
++.cartao::before {
++  content: "";
++  z-index: -1;
++  background: linear-gradient(transparent 37%, #16091133 52%, #150b12b8 77%, #120911e6);
++}
++.abrir, .interesse {
++  background: #ffffff24;
++  border: 1px solid #ffffff54;
++  backdrop-filter: blur(12px);
++}
++.abrir {
++  position: absolute;
++  right: 16px;
++  top: 16px;
++  width: 38px;
++  height: 38px;
++  justify-content: center;
++  border-radius: 50%;
++  background: #21141e42;
++  transition: background .2s, color .2s;
++}
++@media (hover: hover) {
++  .cartao:hover img { transform: scale(1.035); }
++  .cartao:hover .abrir { background: white; color: #2c202b; }
++}
++.nome { font-size: 30px; line-height: 1.2; letter-spacing: -.04em; font-weight: 450; }
++.nome strong { font-weight: 750; }
++.cidade { gap: 5px; font-size: 15px; margin-top: 6px; }
++.interesses { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
++.interesse {
++  gap: 6px;
++  padding: 6px 12px;
++  border-radius: 24px;
++  font-size: 13px;
++  font-weight: 550;
++  line-height: 18px;
++}
++
++.vazio { text-align: center; padding-block: 56px; }
++.vazio h2 { margin: 14px 0 8px; letter-spacing: -.03em; }
++.vazio p, .descricao p { color: var(--secundario); line-height: 1.6; }
++.vazio .acao { margin: 24px auto 0; }
++dialog {
++  width: min(820px, 92%);
++  max-height: 90dvh;
++  background: var(--papel);
++  color: var(--texto);
++  border-radius: 24px;
++  border: 0;
++  padding: 0;
++  overscroll-behavior: contain;
++}
++dialog::backdrop { background: #1a0c17a6; backdrop-filter: blur(5px); }
++.detalhes { display: grid; grid-template-columns: 1fr 1fr; }
++.detalhes img { width: 100%; height: 100%; object-fit: cover; }
++.descricao { padding: 32px; }
++.voltar { gap: 8px; color: var(--destaque); font-weight: 650; margin-bottom: 28px; }
++.voltar:hover { text-decoration: underline; }
++.descricao .cidade { color: var(--secundario); }
++.descricao h3 { font-size: 16px; margin: 24px 0 8px; }
++.descricao .interesses { margin: 0; }
++.descricao .interesse { background: var(--suave); color: var(--destaque); border: 0; }
++
++@media (max-width: 1000px) {
++  .grade { gap: 18px; }
++  .cartao { padding: 18px; aspect-ratio: 1 / 1.22; }
++  .nome { font-size: 26px; }
++  .interesse { padding: 5px 9px; }
++}
++@media (max-width: 860px) {
++  .grade { grid-template-columns: repeat(2, minmax(0, 1fr)); }
++  .cartao { aspect-ratio: 1 / 1.12; }
++  form { gap: 12px; }
++  .acao { padding-inline: 20px; }
++}
++@media (max-width: 720px) {
++  .barra { height: 66px; }
++  .marca { font-size: 25px; gap: 5px; letter-spacing: -1.4px; }
++  .marca svg { width: 34px; }
++  nav { gap: 16px; }
++  nav a { font-size: 14px; gap: 5px; }
++  .tema { width: 36px; height: 36px; }
++  main { padding-block: 28px 40px; }
++  .titulo { flex-direction: column; align-items: flex-start; gap: 6px; margin-bottom: 20px; }
++  .titulo p { font-size: 14px; }
++  form { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 24px; gap: 16px 12px; }
++  .acao { grid-column: 1 / -1; }
++  .detalhes { grid-template-columns: 1fr; }
++  dialog { width: min(420px, 92%); }
++  .detalhes img { aspect-ratio: 1.25; height: auto; object-position: center 24%; }
++  .descricao { padding: 22px; }
++  .voltar { margin-bottom: 18px; }
++  .descricao h3 { margin-top: 18px; }
++}
++@media (max-width: 580px) {
++  .grade { grid-template-columns: minmax(0, 1fr); }
++  .cartao { padding: 22px; }
++  .nome { font-size: 29px; }
++  .interesse { padding: 6px 12px; }
++  h1 { font-size: clamp(29px, 9vw, 36px); }
++  .campo svg:first-child { display: none; }
++  .campo svg:last-child { right: 10px; }
++  select { padding: 0 28px 0 12px; font-size: 15px; }
++}
++@media (max-width: 400px) {
++  nav a svg { display: none; }
++  form { grid-template-columns: 1fr; gap: 12px; }
++  .campo svg:first-child { display: block; }
++  select { padding-left: 46px; font-size: 16px; }
++}
++@media (prefers-reduced-motion: reduce) {
++  * { transition: none !important; }
++}
+--- /dev/null
++++ b/app/icones.jsx
+@@ -0,0 +1,59 @@
++const desenhos = {
++  descobrir: (
++    <>
++      <circle cx="12" cy="12" r="9.5" />
++      <path d="m16.6 7.4-2.8 6.4-6.4 2.8 2.8-6.4z" />
++    </>
++  ),
++  lua: <path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z" />,
++  sol: (
++    <>
++      <circle cx="12" cy="12" r="4" />
++      <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
++    </>
++  ),
++  cidade: (
++    <>
++      <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
++      <circle cx="12" cy="10" r="2.8" />
++    </>
++  ),
++  interesse: <path d="M12 21C9 18 2 13.6 2 8.4 2 3 8.5 1 12 6c3.5-5 10-3 10 2.4C22 13.6 15 18 12 21Z" />,
++  expandir: <path d="m6 9 6 6 6-6" />,
++  filtros: (
++    <>
++      <path d="M3 7h3m5 0h10M3 17h10m5 0h3" />
++      <circle cx="8.5" cy="7" r="2.5" />
++      <circle cx="15.5" cy="17" r="2.5" />
++    </>
++  ),
++  abrir: <path d="M5 19 19 5M5.5 5H19v13.5" />,
++  voltar: <path d="M20 12H4m7-7-7 7 7 7" />,
++  busca: (
++    <>
++      <circle cx="10.5" cy="10.5" r="7.5" />
++      <path d="m16 16 5 5M8 10.5h5" />
++    </>
++  ),
++  Cinema: <path d="m3 10 18-4-1-4L2 6l1 4v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-9H3Zm3-5 3 3.6m3-5 3 3.6" />,
++  Trilhas: <path d="m2 20 8-16 8 16H2Zm12-8 3-5 5 13h-4m-12-8 3 1 2-2 3 1" />,
++  Música: (
++    <>
++      <path d="M9 18V5l12-2v13M9 9l12-2" />
++      <ellipse cx="6" cy="18" rx="3" ry="2.5" />
++      <ellipse cx="18" cy="16" rx="3" ry="2.5" />
++    </>
++  ),
++  Culinária: <path d="M6 14a5 5 0 0 1 1-10 6 6 0 0 1 10 0 5 5 0 0 1 1 10v7H6zm0 3h12" />,
++  Leitura: <path d="M12 6C9 4 5 4 2 4v15c3 0 7 0 10 2 3-2 7-2 10-2V4c-3 0-7 0-10 2Zm0 0v15" />,
++};
++
++export default function Icone({ nome, tamanho = 20 }) {
++  return (
++    <svg width={tamanho} height={tamanho} viewBox="0 0 24 24" fill="none"
++      stroke="currentColor" strokeWidth="1.85" strokeLinecap="round"
++      strokeLinejoin="round" aria-hidden="true">
++      {desenhos[nome]}
++    </svg>
++  );
++}
+--- a/app/layout.jsx
++++ b/app/layout.jsx
+@@ -1,5 +1,11 @@
+-export const metadata = { title: 'Encontro' };
++import './globals.css';
++
++export const metadata = { title: 'Descobrir perfis | Encontro' };
+ 
+ export default function Layout({ children }) {
+-  return <html lang="pt-BR"><body>{children}</body></html>;
++  return (
++    <html lang="pt-BR">
++      <body>{children}</body>
++    </html>
++  );
+ }
+--- a/app/page.jsx
++++ b/app/page.jsx
+@@ -1,3 +1,168 @@
++'use client';
++
++import { useEffect, useRef, useState } from 'react';
++import perfis from '../dados/perfis.json';
++import Icone from './icones';
++
++const cidades = [...new Set(perfis.map((perfil) => perfil.city))];
++const interesses = [...new Set(perfis.flatMap((perfil) => perfil.interests))];
++const semFiltros = { cidade: '', interesse: '' };
++
++function Cabecalho({ escuro, alternarTema }) {
++  return (
++    <header>
++      <div className="container barra">
++        <div className="marca">
++          <svg viewBox="0 0 44 40" width="42" height="40" fill="currentColor" aria-hidden="true">
++            <path fillRule="evenodd" d="M22 38C18 34 1 24 1 13 1 1 15-3 22 7 29-3 43 1 43 13c0 11-17 21-21 25Zm-1-9c9-6 15-12 13-17-2-5-9-3-13 4-3 5-5 6-8 3-2-2-3 0-2 2 3 6 9 5 13-2 3-5 6-6 6-4 0 3-4 8-9 14Z" />
++          </svg>
++          encontro
++        </div>
++        <nav aria-label="Principal">
++          <a href="#descobrir" aria-current="page">
++            <Icone nome="descobrir" tamanho={21} /> Descobrir
++          </a>
++          <button className="tema" aria-label={escuro ? 'Ativar tema claro' : 'Ativar tema escuro'}
++            onClick={alternarTema}>
++            <Icone nome={escuro ? 'sol' : 'lua'} />
++          </button>
++        </nav>
++      </div>
++    </header>
++  );
++}
++
++function Seletor({ titulo, icone, opcoes, valor, alterar }) {
++  return (
++    <label>
++      {titulo}
++      <span className="campo">
++        <Icone nome={icone} />
++        <select value={valor} onChange={(event) => alterar(event.target.value)}>
++          <option value="">Todos</option>
++          {opcoes.map((opcao) => <option key={opcao}>{opcao}</option>)}
++        </select>
++        <Icone nome="expandir" tamanho={17} />
++      </span>
++    </label>
++  );
++}
++
++function DadosPerfil({ perfil, completo = false }) {
++  const itens = completo ? perfil.interests : perfil.interests.slice(0, 2);
++  return (
++    <>
++      <span className="nome">
++        <strong>{perfil.name}</strong>, {perfil.age}
++      </span>
++      <span className="cidade"><Icone nome="cidade" tamanho={17} />{perfil.city}</span>
++      {completo && <h3>Interesses</h3>}
++      <span className="interesses">
++        {itens.map((item) => (
++          <span className="interesse" key={item}><Icone nome={item} tamanho={16} />{item}</span>
++        ))}
++      </span>
++    </>
++  );
++}
++
++function Detalhes({ perfil, aoFechar }) {
++  const dialogo = useRef(null);
++
++  useEffect(() => {
++    dialogo.current.showModal();
++  }, []);
++
++  return (
++    <dialog ref={dialogo} aria-label={`Perfil de ${perfil.name}`} onClose={aoFechar}>
++      <div className="detalhes">
++        <img src={perfil.photo} alt={`Foto de ${perfil.name}`} width="508" height="508" />
++        <div className="descricao">
++          <button className="voltar" onClick={() => dialogo.current.close()}>
++            <Icone nome="voltar" /> Voltar aos perfis
++          </button>
++          <DadosPerfil perfil={perfil} completo />
++          <h3>Sobre mim</h3>
++          <p>{perfil.bio}</p>
++        </div>
++      </div>
++    </dialog>
++  );
++}
++
+ export default function Inicio() {
+-  return <main><h1>Encontro</h1></main>;
++  const [aberto, setAberto] = useState(null);
++  const ultimoCartao = useRef(null);
++  const [escuro, setEscuro] = useState(false);
++  const [selecao, setSelecao] = useState(semFiltros);
++  const [aplicados, setAplicados] = useState(semFiltros);
++  const resultados = perfis.filter((perfil) =>
++    (!aplicados.cidade || perfil.city === aplicados.cidade) &&
++    (!aplicados.interesse || perfil.interests.includes(aplicados.interesse))
++  );
++
++  function voltar() {
++    setAberto(null);
++    ultimoCartao.current.focus({ preventScroll: true });
++  }
++
++  function aplicar(event) {
++    event.preventDefault();
++    setAplicados(selecao);
++  }
++
++  function limpar() {
++    setSelecao(semFiltros);
++    setAplicados(semFiltros);
++  }
++
++  return (
++    <div className={escuro ? 'app escuro' : 'app'} id="descobrir">
++      <Cabecalho escuro={escuro} alternarTema={() => setEscuro(!escuro)} />
++      <main className="container">
++        <div className="titulo">
++          <h1>
++            Descobrir perfis
++            <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
++              <path d="m5 15 3-12m5 17L26 8m-8 20 12-3" stroke="currentColor" strokeWidth="4" strokeLinecap="round" />
++            </svg>
++          </h1>
++          <p role="status">
++            {resultados.length === 1 ? '1 perfil encontrado' : `${resultados.length} perfis encontrados`}
++          </p>
++        </div>
++        <form onSubmit={aplicar}>
++          <Seletor titulo="Cidade" icone="cidade" opcoes={cidades} valor={selecao.cidade}
++            alterar={(cidade) => setSelecao({ ...selecao, cidade })} />
++          <Seletor titulo="Interesse" icone="interesse" opcoes={interesses} valor={selecao.interesse}
++            alterar={(interesse) => setSelecao({ ...selecao, interesse })} />
++          <button className="acao"><Icone nome="filtros" />Aplicar filtros</button>
++        </form>
++        {resultados.length ? (
++          <ul className="grade">
++            {resultados.map((perfil) => (
++              <li key={perfil.id}>
++                <button className="cartao" aria-haspopup="dialog" onClick={(event) => {
++                  ultimoCartao.current = event.currentTarget;
++                  setAberto(perfil);
++                }}>
++                  <img src={perfil.photo} alt="" width="508" height="508" />
++                  <span className="abrir"><Icone nome="abrir" /></span>
++                  <DadosPerfil perfil={perfil} />
++                </button>
++              </li>
++            ))}
++          </ul>
++        ) : (
++          <section className="vazio">
++            <Icone nome="busca" tamanho={44} />
++            <h2>Nenhum perfil encontrado</h2>
++            <p>Tente outra cidade ou outro interesse.</p>
++            <button className="acao" onClick={limpar}>Limpar filtros</button>
++          </section>
++        )}
++        {aberto && <Detalhes perfil={aberto} aoFechar={voltar} />}
++      </main>
++    </div>
++  );
+ }
+--- /dev/null
++++ b/next.config.mjs
+@@ -0,0 +1,3 @@
++export default {
++  devIndicators: false,
++};

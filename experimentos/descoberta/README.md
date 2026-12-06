@@ -9,4 +9,4 @@ A [base Next.js e o enunciado](base/README.md) formam a entrada comum da tarefa.
 3. Fornecer o texto integral de [ENUNCIADO.md](base/ENUNCIADO.md). Para C0, fornecer esse único enunciado funcional. A orientação adicional de C1–C5 segue o [registro de decisões](../../DECISIONS.md).
 4. Avaliar a entrega em outro ambiente, com a mesma ficha para todas as condições. Arquivar o código entregue e as evidências antes de iniciar outra execução.
 
-A condição C5, as repetições, a configuração do agente e o procedimento de correção continuam sujeitos ao piloto. Este pacote permite uma verificação de ponta a ponta da montagem do ensaio. A comparação entre as duas Skills depende das respectivas implementações.
+A condição C5, as repetições, a configuração do agente e o procedimento de correção continuam sujeitos ao piloto. Este pacote permite uma verificação de ponta a ponta da montagem do ensaio. As [Skills ABNT e WCAG e o roteiro piloto](piloto-skills.md) estão preparados para a primeira rodada comparativa.

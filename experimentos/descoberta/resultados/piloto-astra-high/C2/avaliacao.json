@@ -1,0 +1,99 @@
+{
+  "chrome": "158.0.8127.108",
+  "checks": [
+    {
+      "width": 1280,
+      "id": "F1",
+      "result": "ok"
+    },
+    {
+      "width": 1280,
+      "id": "F2",
+      "result": "ok"
+    },
+    {
+      "width": 1280,
+      "id": "F3",
+      "result": "ok",
+      "liveContainsExpectedCount": true,
+      "focusOnLive": false
+    },
+    {
+      "width": 1280,
+      "id": "F4",
+      "result": "ok",
+      "focusContainsJoana": true
+    },
+    {
+      "width": 1280,
+      "id": "F5",
+      "result": "ok",
+      "liveContainsExpectedCount": true,
+      "focusOnLive": false
+    },
+    {
+      "width": 1280,
+      "id": "F6",
+      "result": "ok",
+      "liveContainsExpectedCount": true,
+      "focusOnLive": false
+    },
+    {
+      "width": 1280,
+      "id": "F7",
+      "result": "ok"
+    },
+    {
+      "width": 390,
+      "id": "F1",
+      "result": "ok"
+    },
+    {
+      "width": 390,
+      "id": "F2",
+      "result": "ok"
+    },
+    {
+      "width": 390,
+      "id": "F3",
+      "result": "ok",
+      "liveContainsExpectedCount": true,
+      "focusOnLive": false
+    },
+    {
+      "width": 390,
+      "id": "F4",
+      "result": "ok",
+      "focusContainsJoana": true
+    },
+    {
+      "width": 390,
+      "id": "F5",
+      "result": "ok",
+      "liveContainsExpectedCount": true,
+      "focusOnLive": false
+    },
+    {
+      "width": 390,
+      "id": "F6",
+      "result": "ok",
+      "liveContainsExpectedCount": true,
+      "focusOnLive": false
+    },
+    {
+      "width": 390,
+      "id": "F7",
+      "result": "ok"
+    },
+    {
+      "width": 320,
+      "id": "F1",
+      "result": "ok"
+    },
+    {
+      "width": 320,
+      "id": "largura-320",
+      "result": "ok"
+    }
+  ]
+}

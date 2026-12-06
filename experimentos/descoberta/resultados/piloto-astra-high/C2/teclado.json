@@ -1,0 +1,167 @@
+{
+  "chrome": "158.0.8127.108",
+  "keyboard": [
+    {
+      "width": 1280,
+      "pressed": [
+        "Tab",
+        "Tab",
+        "Tab",
+        "Enter",
+        "Tab",
+        "Tab",
+        "Enter",
+        "Enter"
+      ],
+      "stages": [
+        {
+          "description": "Filtro de cidade",
+          "tag": "SELECT",
+          "value": "",
+          "text": "TodosSão PauloRecifeBelo Horizonte",
+          "focusVisible": true
+        },
+        {
+          "description": "Filtro de interesse",
+          "tag": "SELECT",
+          "value": "",
+          "text": "TodosCinemaTrilhasMúsicaCulináriaLeitura",
+          "focusVisible": true
+        },
+        {
+          "description": "Aplicar filtros",
+          "tag": "BUTTON",
+          "value": "",
+          "text": "Aplicar filtros",
+          "focusVisible": true
+        },
+        {
+          "description": "Cartão de Joana",
+          "tag": "BUTTON",
+          "value": "",
+          "text": "Ver perfil de Joana, 28",
+          "focusVisible": true
+        },
+        {
+          "description": "Voltar aos perfis",
+          "tag": "BUTTON",
+          "value": "",
+          "text": "Voltar aos perfis",
+          "focusVisible": true
+        }
+      ],
+      "selectValuesInAutomation": true,
+      "detailHorizontalOverflow": false,
+      "returnFocus": true,
+      "status": "ok"
+    },
+    {
+      "width": 390,
+      "pressed": [
+        "Tab",
+        "Tab",
+        "Tab",
+        "Enter",
+        "Tab",
+        "Tab",
+        "Enter",
+        "Enter"
+      ],
+      "stages": [
+        {
+          "description": "Filtro de cidade",
+          "tag": "SELECT",
+          "value": "",
+          "text": "TodosSão PauloRecifeBelo Horizonte",
+          "focusVisible": true
+        },
+        {
+          "description": "Filtro de interesse",
+          "tag": "SELECT",
+          "value": "",
+          "text": "TodosCinemaTrilhasMúsicaCulináriaLeitura",
+          "focusVisible": true
+        },
+        {
+          "description": "Aplicar filtros",
+          "tag": "BUTTON",
+          "value": "",
+          "text": "Aplicar filtros",
+          "focusVisible": true
+        },
+        {
+          "description": "Cartão de Joana",
+          "tag": "BUTTON",
+          "value": "",
+          "text": "Ver perfil de Joana, 28",
+          "focusVisible": true
+        },
+        {
+          "description": "Voltar aos perfis",
+          "tag": "BUTTON",
+          "value": "",
+          "text": "Voltar aos perfis",
+          "focusVisible": true
+        }
+      ],
+      "selectValuesInAutomation": true,
+      "detailHorizontalOverflow": false,
+      "returnFocus": true,
+      "status": "ok"
+    },
+    {
+      "width": 320,
+      "pressed": [
+        "Tab",
+        "Tab",
+        "Tab",
+        "Enter",
+        "Tab",
+        "Tab",
+        "Enter",
+        "Enter"
+      ],
+      "stages": [
+        {
+          "description": "Filtro de cidade",
+          "tag": "SELECT",
+          "value": "",
+          "text": "TodosSão PauloRecifeBelo Horizonte",
+          "focusVisible": true
+        },
+        {
+          "description": "Filtro de interesse",
+          "tag": "SELECT",
+          "value": "",
+          "text": "TodosCinemaTrilhasMúsicaCulináriaLeitura",
+          "focusVisible": true
+        },
+        {
+          "description": "Aplicar filtros",
+          "tag": "BUTTON",
+          "value": "",
+          "text": "Aplicar filtros",
+          "focusVisible": true
+        },
+        {
+          "description": "Cartão de Joana",
+          "tag": "BUTTON",
+          "value": "",
+          "text": "Ver perfil de Joana, 28",
+          "focusVisible": true
+        },
+        {
+          "description": "Voltar aos perfis",
+          "tag": "BUTTON",
+          "value": "",
+          "text": "Voltar aos perfis",
+          "focusVisible": true
+        }
+      ],
+      "selectValuesInAutomation": true,
+      "detailHorizontalOverflow": false,
+      "returnFocus": true,
+      "status": "ok"
+    }
+  ]
+}

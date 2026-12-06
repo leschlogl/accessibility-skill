@@ -1,0 +1,500 @@
+--- /dev/null
++++ b/app/globals.css
+@@ -0,0 +1,279 @@
++:root {
++  --ink: #31232d;
++  --muted: #655a62;
++  --accent: #a7254e;
++  --line: #e8dfe0;
++  --serif: Georgia, 'Times New Roman', serif;
++}
++
++* { box-sizing: border-box; }
++
++body {
++  margin: 0;
++  background: #fcf9f7;
++  color: var(--ink);
++  font: 1rem/1.5 system-ui, sans-serif;
++}
++
++h1, h2, p, ul { margin: 0; }
++h1, h2, .name, header {
++  font-family: var(--serif);
++  font-weight: 700;
++  line-height: 1.15;
++  letter-spacing: -.035em;
++}
++
++h1 { font-size: clamp(2rem, 4vw, 2.75rem); }
++h2 { font-size: 1.5rem; }
++svg { flex: none; }
++button, select {
++  color: inherit;
++  font: inherit;
++  cursor: pointer;
++  scroll-margin: 1rem;
++}
++
++button {
++  display: inline-flex;
++  align-items: center;
++  justify-content: center;
++  gap: .625rem;
++  border: 0;
++  background: transparent;
++  padding: 0;
++  font-weight: 600;
++}
++
++:focus-visible {
++  outline: 3px solid #2455ab;
++  outline-offset: 4px;
++}
++
++.sr-only {
++  position: absolute;
++  width: 1px;
++  height: 1px;
++  overflow: hidden;
++  clip-path: inset(50%);
++  white-space: nowrap;
++}
++
++header {
++  display: flex;
++  justify-content: center;
++  align-items: center;
++  gap: .55rem;
++  background: white;
++  border-bottom: 1px solid var(--line);
++  padding: 1.15rem 0;
++  font-size: 2rem;
++  color: #812141;
++}
++
++main {
++  width: min(68rem, 92%);
++  margin: clamp(1.5rem, 3vw, 2.5rem) auto 4rem;
++}
++
++.heading {
++  display: flex;
++  flex-wrap: wrap;
++  justify-content: space-between;
++  align-items: baseline;
++  gap: .5rem 1rem;
++}
++
++[role="status"], .city, .empty p { color: var(--muted); }
++[role="status"] { font-size: .95rem; }
++
++form {
++  display: grid;
++  grid-template-columns: repeat(2, minmax(0, 1fr)) auto;
++  align-items: end;
++  gap: 1.25rem;
++  margin: 1.5rem 0 2rem;
++}
++
++label {
++  min-width: 0;
++  font-weight: 600;
++  font-size: .9rem;
++}
++
++.select {
++  position: relative;
++  display: flex;
++  align-items: center;
++  margin-top: .4rem;
++}
++
++.select svg {
++  position: absolute;
++  pointer-events: none;
++  left: 1rem;
++  color: var(--accent);
++}
++
++.select svg:last-child {
++  left: auto;
++  right: .9rem;
++  color: var(--ink);
++}
++
++select, .primary {
++  border-radius: .8rem;
++  min-height: 3.125rem;
++}
++
++select {
++  min-width: 0;
++  width: 100%;
++  appearance: none;
++  background: white;
++  border: 1px solid #96868e;
++  padding: .625rem 2.8rem;
++  font-size: 1rem;
++  font-weight: 400;
++}
++
++select:hover { border-color: var(--accent); }
++
++.primary {
++  background: var(--accent);
++  color: white;
++  padding: .7rem 1.75rem;
++}
++
++.primary:hover { background: #861839; }
++
++.grid {
++  display: grid;
++  grid-template-columns: repeat(3, minmax(0, 1fr));
++  gap: 1.5rem;
++  list-style: none;
++  padding: 0;
++}
++
++.card, article {
++  overflow: hidden;
++  background: white;
++  border-radius: 1.3rem;
++  box-shadow: 0 2px 10px #4b24300d, 0 0 0 1px #41242e12;
++}
++
++.card {
++  display: block;
++  width: 100%;
++  height: 100%;
++  text-align: left;
++  font-weight: 400;
++}
++
++img {
++  display: block;
++  width: 100%;
++  height: auto;
++}
++
++.card img {
++  aspect-ratio: 5 / 4;
++  object-fit: cover;
++  object-position: center 22%;
++}
++
++.summary {
++  display: grid;
++  grid-template-columns: minmax(0, 1fr) auto;
++  align-items: center;
++  gap: .3rem .5rem;
++  padding: 1.125rem 1.25rem 1.25rem;
++}
++
++.name { font-size: 1.75rem; }
++.city, .tag {
++  display: flex;
++  align-items: center;
++  gap: .35rem;
++}
++
++.city { font-size: .9375rem; }
++.city svg, .tag svg { width: 1.05rem; height: 1.05rem; }
++
++.arrow {
++  grid-area: 1 / 2 / 3;
++  display: grid;
++  place-items: center;
++  width: 2.5rem;
++  height: 2.5rem;
++  color: var(--accent);
++  background: #fcecf0;
++  border-radius: 50%;
++}
++
++.card:hover, .card:focus-visible { box-shadow: 0 6px 20px #4b24301c, 0 0 0 1px #c990a0; }
++.card:hover .arrow, .card:focus-visible .arrow { color: white; background: var(--accent); }
++
++.interests {
++  display: flex;
++  flex-wrap: wrap;
++  gap: .5rem;
++  grid-column: 1 / -1;
++  margin-top: .65rem;
++}
++
++.tag {
++  font-size: .85rem;
++  font-weight: 500;
++  border-radius: 2rem;
++  padding: .32rem .75rem;
++  background: #fbeaf0;
++  color: #8a2445;
++}
++
++[data-interest="Trilhas"] { background: #e5f3ea; color: #21604a; }
++[data-interest="Música"] { background: #f0ebfb; color: #634694; }
++[data-interest="Culinária"] { background: #fff0db; color: #864618; }
++[data-interest="Leitura"] { background: #e6f0fa; color: #325b87; }
++
++.empty { padding: 3rem 0; text-align: center; }
++.empty p { margin: .625rem 0 1.5rem; }
++
++.detail { max-width: 58rem; margin: auto; }
++.back {
++  min-height: 2.75rem;
++  color: var(--accent);
++  margin-bottom: 1rem;
++}
++
++.back:hover { text-decoration: underline; }
++article {
++  display: grid;
++  grid-template-columns: repeat(2, minmax(0, 1fr));
++  align-items: center;
++}
++
++.about { padding: clamp(1.25rem, 3.5vw, 3rem); }
++.about .city { margin-top: .5rem; font-size: 1rem; }
++.about h2 { margin: 1.75rem 0 .5rem; }
++.about p { line-height: 1.65; }
++
++@media (max-width: 58rem) {
++  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
++  form { gap: 1rem; }
++  .primary { padding-inline: 1rem; }
++}
++
++@media (max-width: 46rem) {
++  form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
++  .primary { grid-column: 1 / -1; }
++  .detail { max-width: 31.75rem; }
++  article { grid-template-columns: minmax(0, 1fr); }
++}
++
++@media (max-width: 38rem) {
++  main { width: min(100% - 2rem, 28rem); }
++  form, .grid { grid-template-columns: minmax(0, 1fr); }
++  form { margin: 1.25rem 0 1.5rem; }
++  header { font-size: 1.75rem; padding: .85rem 0; }
++  .summary { padding: 1rem; }
++}
+--- /dev/null
++++ b/app/icons.jsx
+@@ -0,0 +1,35 @@
++const paths = {
++  cidade: <><path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="2.8" /></>,
++  interesse: <path d="M12 21 3.8 13C-2 6.8 6.2-.6 12 6.1 17.8-.6 26 6.8 20.2 13Z" />,
++  abrir: <path d="M4 12h16m-7-7 7 7-7 7" />,
++  voltar: <path d="M20 12H4m7-7-7 7 7 7" />,
++  selecionar: <path d="m6 9 6 6 6-6" />,
++  filtros: <><path d="M3 7h3m6 0h9M3 17h9m6 0h3" /><circle cx="9" cy="7" r="3" /><circle cx="15" cy="17" r="3" /></>,
++  Cinema: <><rect x="2" y="3" width="20" height="18" rx="2" /><path d="M7 3v18M17 3v18M2 9h5m10 0h5M2 15h5m10 0h5M7 12h10" /></>,
++  Trilhas: <path d="M1.5 20 10 4l5 9 3-5 5 12ZM7 10l3 2 3-2" />,
++  Música: <><path d="M9 18V6l12-3v12M9 10l12-3" /><ellipse cx="6" cy="18" rx="3" ry="2.5" /><ellipse cx="18" cy="15" rx="3" ry="2.5" /></>,
++  Culinária: <path d="M5 14a5 5 0 0 1 1.7-9.7 6.5 6.5 0 0 1 10.6 0A5 5 0 0 1 19 14v7H5Zm0 3h14" />,
++  Leitura: <path d="M12 6C9 4 6 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2Zm0 0v15" />,
++};
++
++export function Icon({ name }) {
++  return (
++    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"
++      fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
++      {paths[name]}
++    </svg>
++  );
++}
++
++export function Brand() {
++  return (
++    <header>
++      <svg aria-hidden="true" viewBox="0 0 48 40" width="43" height="36">
++        <path fill="#e35e72" d="M24 38C21 34 0 23 1 11 2-1 17-3 24 8c7-11 22-9 23 3 1 12-20 23-23 27Z" />
++        <path fill="#a7254e" d="M24 8c5 8 4 18-5 26l5 4c3-4 24-15 23-27C46-1 31-3 24 8Z" />
++        <path fill="#fff" d="M24 8c-6 8-5 16 0 22 5-6 6-14 0-22Z" />
++      </svg>
++      Encontro
++    </header>
++  );
++}
+--- a/app/layout.jsx
++++ b/app/layout.jsx
+@@ -1,5 +1,11 @@
+-export const metadata = { title: 'Encontro' };
++import './globals.css';
++
++export const metadata = { title: 'Descobrir perfis | Encontro' };
+ 
+ export default function Layout({ children }) {
+-  return <html lang="pt-BR"><body>{children}</body></html>;
++  return (
++    <html lang="pt-BR">
++      <body>{children}</body>
++    </html>
++  );
+ }
+--- a/app/page.jsx
++++ b/app/page.jsx
+@@ -1,3 +1,160 @@
++'use client';
++
++import { useLayoutEffect, useRef, useState } from 'react';
++import profiles from '../dados/perfis.json';
++import { Brand, Icon } from './icons';
++
++const cities = [...new Set(profiles.map(profile => profile.city))].sort();
++const interests = [...new Set(profiles.flatMap(profile => profile.interests))].sort();
++
++const portraits = {
++  camila: 'Camila sorri ao sol, de blusa vermelha e brincos de argola, diante de flores.',
++  diego: 'Diego sorri ao lado de um muro pintado, com uma rua ao fundo.',
++  joana: 'Joana sorri de camiseta verde, com plantas e luminárias ao fundo.',
++  rafa: 'Rafa posa de camiseta bege ao ar livre, com montanhas ao fundo.',
++  alex: 'Alex sorri de camiseta preta diante de uma parede lilás.',
++  marina: 'Marina sorri de blusa azul, com a luz do sol nos cabelos e árvores ao fundo.',
++};
++
++function Filter({ name, label, options }) {
++  return (
++    <label>
++      {label}
++      <span className="select">
++        <Icon name={name} />
++        <select name={name}>
++          <option value="">Todos</option>
++          {options.map(option => <option key={option}>{option}</option>)}
++        </select>
++        <Icon name="selecionar" />
++      </span>
++    </label>
++  );
++}
++
++function City({ city }) {
++  return <span className="city"><Icon name="cidade" />{city}</span>;
++}
++
++function Interests({ items }) {
++  return (
++    <span className="interests">
++      {items.map(item => (
++        <span className="tag" data-interest={item} key={item}>
++          <Icon name={item} />{item}
++        </span>
++      ))}
++    </span>
++  );
++}
++
++function Profile({ profile, onBack, backRef }) {
++  return (
++    <div className="detail">
++      <button className="back" ref={backRef} onClick={onBack}>
++        <Icon name="voltar" /> Voltar aos perfis
++      </button>
++      <article>
++        <img src={profile.photo} alt={portraits[profile.id]} width="508" height="508" />
++        <div className="about">
++          <h1>{profile.name}, {profile.age}</h1>
++          <City city={profile.city} />
++          <h2>Sobre mim</h2>
++          <p>{profile.bio}</p>
++          <h2>Interesses</h2>
++          <Interests items={profile.interests} />
++        </div>
++      </article>
++    </div>
++  );
++}
++
+ export default function Inicio() {
+-  return <main><h1>Encontro</h1></main>;
++  const [filters, setFilters] = useState({});
++  const [selected, setSelected] = useState(null);
++  const form = useRef(null);
++  const origin = useRef(null);
++  const back = useRef(null);
++
++  const results = profiles.filter(profile =>
++    (!filters.cidade || profile.city === filters.cidade) &&
++    (!filters.interesse || profile.interests.includes(filters.interesse))
++  );
++
++  useLayoutEffect(() => {
++    if (selected) {
++      window.scrollTo(0, 0);
++      back.current.focus();
++    } else if (origin.current) {
++      const { card, scrollY } = origin.current;
++      window.scrollTo(0, scrollY);
++      card.focus();
++      origin.current = null;
++    }
++  }, [selected]);
++
++  function apply(event) {
++    event.preventDefault();
++    setFilters(Object.fromEntries(new FormData(event.currentTarget)));
++  }
++
++  function clear() {
++    form.current.reset();
++    setFilters({});
++    form.current.elements.cidade.focus();
++  }
++
++  return (
++    <>
++      <Brand />
++      <main>
++        <div hidden={!!selected}>
++          <div className="heading">
++            <h1>Descobrir perfis</h1>
++            <p role="status" aria-atomic="true">
++              {results.length === 1 ? '1 perfil encontrado' : `${results.length} perfis encontrados`}
++            </p>
++          </div>
++          <form ref={form} onSubmit={apply}>
++            <Filter name="cidade" label="Cidade" options={cities} />
++            <Filter name="interesse" label="Interesse" options={interests} />
++            <button className="primary" type="submit">
++              <Icon name="filtros" />Aplicar filtros
++            </button>
++          </form>
++
++          {results.length ? (
++            <ul className="grid" aria-label="Perfis">
++              {results.map(profile => (
++                <li key={profile.id}>
++                  <button className="card" onClick={event => {
++                    origin.current = { card: event.currentTarget, scrollY: window.scrollY };
++                    setSelected(profile);
++                  }}>
++                    <img src={profile.photo} alt="" width="508" height="508" />
++                    <span className="summary">
++                      <span className="name">
++                        <span className="sr-only">Ver perfil de </span>
++                        {profile.name}, {profile.age}<span className="sr-only"> anos</span>
++                      </span>
++                      <City city={profile.city} />
++                      <span className="arrow"><Icon name="abrir" /></span>
++                      <Interests items={profile.interests.slice(0, 2)} />
++                    </span>
++                  </button>
++                </li>
++              ))}
++            </ul>
++          ) : (
++            <div className="empty">
++              <h2>Nenhum perfil encontrado</h2>
++              <p>Tente outra cidade ou outro interesse.</p>
++              <button className="primary" onClick={clear}>Limpar filtros</button>
++            </div>
++          )}
++        </div>
++        {selected && <Profile profile={selected} backRef={back} onBack={() => setSelected(null)} />}
++      </main>
++    </>
++  );
+ }

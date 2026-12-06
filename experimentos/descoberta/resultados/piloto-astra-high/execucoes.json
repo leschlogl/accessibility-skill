@@ -1,0 +1,53 @@
+[
+  {
+    "condition": "C0",
+    "duration_seconds": 219,
+    "exit_code": 0,
+    "requested_model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "usage": {
+      "input_tokens": 436423,
+      "cached_input_tokens": 410752,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 10541,
+      "reasoning_output_tokens": 1315
+    },
+    "skill": null,
+    "skill_file_read_in_tool_log": null,
+    "production_build_ok": true
+  },
+  {
+    "condition": "C2",
+    "duration_seconds": 231,
+    "exit_code": 0,
+    "requested_model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "usage": {
+      "input_tokens": 576250,
+      "cached_input_tokens": 548864,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 10624,
+      "reasoning_output_tokens": 1771
+    },
+    "skill": "acessibilidade-wcag",
+    "skill_file_read_in_tool_log": true,
+    "production_build_ok": true
+  },
+  {
+    "condition": "C3",
+    "duration_seconds": 215,
+    "exit_code": 0,
+    "requested_model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "usage": {
+      "input_tokens": 476817,
+      "cached_input_tokens": 460928,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 9933,
+      "reasoning_output_tokens": 1574
+    },
+    "skill": "acessibilidade-abnt",
+    "skill_file_read_in_tool_log": true,
+    "production_build_ok": true
+  }
+]
