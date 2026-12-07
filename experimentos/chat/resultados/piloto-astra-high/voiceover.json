@@ -1,0 +1,9 @@
+{
+  "status": "inconclusivo",
+  "spoken_output_observed": false,
+  "operating_system": "macOS",
+  "reader": "VoiceOver",
+  "blocker": "A consulta automatizada de leitura expirou (AppleEvent -1712).",
+  "user_reported_reader_active": true,
+  "accessibility_tree_evidence": "Verificacao programatica por condicao em verificacao.json"
+}

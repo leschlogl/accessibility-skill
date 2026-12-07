@@ -1,0 +1,1 @@
+Implemente a tarefa descrita em ENUNCIADO.md. Trabalhe apenas na pasta de execução fornecida e use as dependências já instaladas. $acessibilidade-wcag-chat

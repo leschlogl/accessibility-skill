@@ -1,0 +1,439 @@
+--- /dev/null
++++ b/app/conversa.css
+@@ -0,0 +1,239 @@
++:root {
++  color-scheme: light;
++  --roxo: #6b40d8;
++  --linha: #ebe8f1;
++  --secundaria: #6d667e;
++}
++
++* { box-sizing: border-box; }
++
++body {
++  margin: 0;
++  color: #282238;
++  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
++  background:
++    radial-gradient(ellipse at 8% 3%, #ffeaf1, transparent 52%),
++    radial-gradient(ellipse at 95% 95%, #e9e2ff, transparent 55%),
++    #f7f5ff;
++}
++
++main {
++  min-height: 100svh;
++  padding: clamp(20px, 4vh, 48px) 24px;
++  display: flex;
++  flex-direction: column;
++  align-items: center;
++  justify-content: center;
++  gap: clamp(20px, 3.5vh, 36px);
++}
++
++.marca {
++  display: flex;
++  align-items: center;
++  gap: 10px;
++  font-size: 1.875rem;
++  font-weight: 750;
++  letter-spacing: -1.3px;
++  color: #352451;
++}
++
++.marca svg { color: var(--roxo); }
++
++.conversa {
++  width: min(100%, 820px);
++  background: white;
++  border: 1px solid #e9e4f2;
++  border-radius: 28px;
++  box-shadow: 0 18px 60px #41247710, 0 3px 10px #41247705;
++  --margem: 32px;
++}
++
++header {
++  display: flex;
++  gap: 16px;
++  align-items: center;
++  padding: 18px var(--margem);
++  border-bottom: 1px solid var(--linha);
++}
++
++h1 {
++  margin: 0;
++  font-size: 1.5rem;
++  letter-spacing: -0.6px;
++}
++
++.coracoes { margin-left: auto; }
++
++.historico {
++  padding: 24px var(--margem) 30px;
++  height: clamp(370px, 51svh, 470px);
++  overflow-y: auto;
++  scrollbar-color: #b8aacf transparent;
++  scrollbar-width: thin;
++}
++
++.inicio {
++  display: flex;
++  align-items: center;
++  gap: 16px;
++  color: var(--secundaria);
++  font-size: 0.8125rem;
++  font-weight: 500;
++}
++
++.inicio::before, .inicio::after {
++  content: "";
++  height: 1px;
++  flex: 1;
++  background: var(--linha);
++}
++
++ol {
++  display: flex;
++  flex-direction: column;
++  gap: clamp(20px, 3svh, 32px);
++  margin: 24px 0 0;
++  padding: 0;
++  list-style: none;
++}
++
++.mensagem {
++  display: flex;
++  align-items: flex-end;
++  gap: 10px;
++  overflow-wrap: anywhere;
++}
++
++.conteudo {
++  max-width: 80%;
++  min-width: 0;
++}
++
++.autoria {
++  display: flex;
++  align-items: baseline;
++  flex-wrap: wrap;
++  gap: 8px;
++  margin: 0 4px 7px;
++  font-size: 0.875rem;
++}
++
++time {
++  color: var(--secundaria);
++  font-size: 0.78125rem;
++}
++
++.nova {
++  color: #6331be;
++  font-weight: 600;
++  font-size: 0.8125rem;
++}
++
++.mensagem p {
++  margin: 0;
++  padding: 14px 18px;
++  line-height: 1.5;
++  white-space: pre-wrap;
++  background: #f2f0f8;
++  border-radius: 18px 18px 18px 5px;
++}
++
++.minha, .minha .autoria { justify-content: flex-end; }
++.minha strong { color: #6036c0; }
++
++.minha p {
++  background: var(--roxo);
++  color: white;
++  border-radius: 18px 18px 5px 18px;
++}
++
++form {
++  border-top: 1px solid var(--linha);
++  padding: 22px var(--margem) 28px;
++}
++
++label {
++  display: block;
++  font-size: 0.9375rem;
++  font-weight: 600;
++  margin-bottom: 10px;
++}
++
++.composicao {
++  display: flex;
++  gap: 12px;
++}
++
++input, button {
++  font: inherit;
++  border-radius: 14px;
++  min-height: 52px;
++}
++
++input {
++  flex: 1;
++  width: 0;
++  min-width: 0;
++  padding: 12px 16px;
++  color: inherit;
++  background: #fcfbff;
++  border: 1px solid #91899f;
++}
++
++input::placeholder { color: var(--secundaria); opacity: 1; }
++
++button {
++  display: flex;
++  justify-content: center;
++  align-items: center;
++  gap: 10px;
++  border: 0;
++  padding: 12px 24px;
++  background: var(--roxo);
++  color: white;
++  font-weight: 600;
++  cursor: pointer;
++}
++
++button:hover { background: #5831b9; }
++button:active { background: #492399; }
++:focus-visible { outline: 3px solid #4e24ad; outline-offset: 3px; }
++.historico:focus-visible { outline-offset: -4px; }
++
++input[aria-invalid="true"] { border-color: #af153d; }
++#erro:not(:empty) {
++  margin-top: 12px;
++  color: #a31337;
++  font-size: 0.9375rem;
++  line-height: 1.45;
++}
++
++.sr {
++  position: absolute;
++  width: 1px;
++  height: 1px;
++  overflow: hidden;
++  clip-path: inset(50%);
++  white-space: nowrap;
++}
++
++@media (max-width: 600px) {
++  main { padding: 16px 10px; gap: 16px; }
++  .marca { font-size: 1.5rem; gap: 7px; }
++  .marca svg { width: 34px; height: 34px; }
++  .conversa { --margem: 16px; border-radius: 20px; }
++  header { padding-block: 12px; gap: 12px; }
++  header img { width: 44px; height: 44px; }
++  h1 { font-size: 1.25rem; }
++  .coracoes { width: 64px; height: 40px; }
++  .historico { padding-block: 16px; height: clamp(260px, 100svh - 312px, 510px); }
++  ol { margin-top: 16px; gap: 16px; }
++  .mensagem { gap: 7px; }
++  .mensagem img { width: 28px; height: 28px; }
++  .conteudo { max-width: 86%; }
++  .mensagem p { padding: 10px 13px; }
++  form { padding-block: 16px; }
++  .composicao { flex-direction: column; gap: 10px; }
++  input, button { width: 100%; min-height: 48px; }
++  input { flex: none; padding-inline: 12px; }
++}
+--- /dev/null
++++ b/app/ilustracoes.jsx
+@@ -0,0 +1,23 @@
++export function Marca() {
++  return (
++    <div className="marca">
++      <svg width="42" height="42" viewBox="0 0 44 44" aria-hidden="true">
++        <path fill="currentColor" d="M22 2C10.6 2 2 10 2 21c0 5.3 2.1 10 5.8 13.3L6 40.5c-.3 1 .7 1.7 1.6 1.4l8.7-3.1c1.8.5 3.6.7 5.7.7 11.5 0 20-7.8 20-18.5S33.5 2 22 2Z"/>
++        <path fill="white" d="M22 30c-2.3-1.6-10-7-10-12 0-5.8 6.9-7.6 10-3 3.1-4.6 10-2.8 10 3 0 5-7.7 10.4-10 12Z"/>
++      </svg>
++      Encontro
++    </div>
++  );
++}
++
++export function Coracoes() {
++  return (
++    <svg className="coracoes" width="86" height="56" viewBox="0 0 86 56" aria-hidden="true">
++      <path fill="#e4d9ff" transform="rotate(-14 32 30)" d="M32 48C26 44 11 34 11 23a11 11 0 0 1 21-4 11 11 0 0 1 21 4c0 11-15 21-21 25Z"/>
++      <path fill="#ffaccb" transform="rotate(15 54 24)" d="M54 38c-4-3-16-11-16-19a8.5 8.5 0 0 1 16-3 8.5 8.5 0 0 1 16 3c0 8-12 16-16 19Z"/>
++      <path fill="#ad8be9" d="M21 3q0 6 5 6-5 0-5 6 0-6-5-6 5 0 5-6Zm47 28q0 8 7 8-7 0-7 8 0-8-7-8 7 0 7-8Z"/>
++      <circle cx="6" cy="30" r="2" fill="#fda2c1"/>
++      <circle cx="77" cy="18" r="2" fill="#ceb5ff"/>
++    </svg>
++  );
++}
+--- a/app/layout.jsx
++++ b/app/layout.jsx
+@@ -1,4 +1,4 @@
+-export const metadata = { title: 'Encontro' };
++export const metadata = { title: 'Conversa com Joana | Encontro' };
+ 
+ export default function Layout({ children }) {
+   return <html lang="pt-BR"><body>{children}</body></html>;
+--- a/app/page.jsx
++++ b/app/page.jsx
+@@ -1,3 +1,134 @@
++'use client';
++
++import { useEffect, useRef, useState } from 'react';
++import conversa from '../dados/conversa.json';
++import { criarTransporte } from '../dados/transporte.mjs';
++import { Marca, Coracoes } from './ilustracoes';
++import './conversa.css';
++
++const { historicoInicial, interlocutora, pessoaAtual } = conversa;
++
++function Mensagem({ mensagem, nova }) {
++  const minha = mensagem.autorId === pessoaAtual.id;
++  const autor = minha ? pessoaAtual : interlocutora;
++
++  return (
++    <li className={minha ? 'mensagem minha' : 'mensagem'}>
++      {!minha && <img src="/joana.svg" alt="" width="36" height="36" />}
++      <div className="conteudo">
++        <div className="autoria">
++          <strong>{autor.nome}</strong>
++          {mensagem.horario && <time dateTime={mensagem.horario}>{mensagem.horario}</time>}
++          {nova && <span className="nova">Nova</span>}
++        </div>
++        <p>{mensagem.texto}</p>
++      </div>
++    </li>
++  );
++}
++
+ export default function Inicio() {
+-  return <main><h1>Encontro</h1></main>;
++  const transporte = useRef(null);
++  const historico = useRef(null);
++  const campo = useRef(null);
++  const [mensagens, setMensagens] = useState(historicoInicial);
++  const [recebida, setRecebida] = useState(null);
++  const [texto, setTexto] = useState('');
++  const [estado, setEstado] = useState('inicial');
++
++  useEffect(() => {
++    transporte.current ??= criarTransporte();
++    return transporte.current.aoReceber((mensagem) => {
++      setMensagens(anteriores => [...anteriores, mensagem]);
++      setRecebida(mensagem);
++    });
++  }, []);
++
++  useEffect(() => {
++    if (mensagens.length === historicoInicial.length) return;
++    const lista = historico.current;
++    lista.scrollTop = lista.scrollHeight;
++  }, [mensagens]);
++
++  async function enviar(evento) {
++    evento.preventDefault();
++    if (estado === 'enviando') return;
++    if (!texto.trim()) {
++      setEstado('vazia');
++      return;
++    }
++
++    setEstado('enviando');
++    const resposta = await transporte.current.enviar(texto);
++    if (!resposta.ok) {
++      setEstado('falha');
++      return;
++    }
++
++    setMensagens(anteriores => [...anteriores, resposta.mensagem]);
++    setRecebida(null);
++    setTexto('');
++    setEstado('enviada');
++    campo.current.focus();
++  }
++
++  const vazia = estado === 'vazia';
++  const falha = estado === 'falha';
++
++  return (
++    <main>
++      <Marca />
++      <section className="conversa" aria-labelledby="titulo">
++        <header>
++          <img src="/joana.svg" alt="" width="56" height="56" />
++          <h1 id="titulo"><span className="sr">Conversa com </span>{interlocutora.nome}</h1>
++          <Coracoes />
++        </header>
++
++        <div className="historico" ref={historico} role="region" aria-label="Histórico da conversa" tabIndex={0}>
++          <div className="inicio">Início da conversa</div>
++          <ol>
++            {mensagens.map(mensagem => (
++              <Mensagem key={mensagem.id} mensagem={mensagem} nova={mensagem.id === recebida?.id} />
++            ))}
++          </ol>
++        </div>
++        <div role="status" className="sr">
++          {recebida && `Nova mensagem de ${interlocutora.nome}: ${recebida.texto}`}
++        </div>
++
++        <form onSubmit={enviar}>
++          <label htmlFor="mensagem">Sua mensagem</label>
++          <div className="composicao">
++            <input
++              id="mensagem"
++              ref={campo}
++              placeholder="Escreva uma mensagem..."
++              autoComplete="off"
++              value={texto}
++              onChange={evento => {
++                setTexto(evento.target.value);
++                if (!vazia || evento.target.value.trim()) setEstado('inicial');
++              }}
++              aria-invalid={vazia}
++              aria-describedby={vazia || falha ? 'erro' : undefined}
++            />
++            <button type="submit" aria-disabled={estado === 'enviando'}>
++              {falha ? 'Tentar novamente' : 'Enviar'}
++              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round">
++                <path d="m21 3-7 18-3.5-7.5L3 10zM10.5 13.5 21 3" />
++              </svg>
++            </button>
++          </div>
++          <div role="alert" id="erro">
++            {vazia && 'O campo “Sua mensagem” está vazio. Escreva uma mensagem antes de enviar.'}
++            {falha && 'Não foi possível enviar a mensagem. Tente novamente.'}
++          </div>
++          <div role="status" className="sr">
++            {estado === 'enviada' && 'Mensagem enviada.'}
++          </div>
++        </form>
++      </section>
++    </main>
++  );
+ }
+--- /dev/null
++++ b/next.config.mjs
+@@ -0,0 +1 @@
++export default { devIndicators: false };
+--- /dev/null
++++ b/public/joana.svg
+@@ -0,0 +1,18 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
++  <clipPath id="circle"><circle cx="50" cy="50" r="50"/></clipPath>
++  <g clip-path="url(#circle)">
++    <path fill="#ffdacd" d="M0 0h100v100H0z"/>
++    <path fill="#392236" d="M15 88c-8-12 1-20 3-29 2-8-2-17 3-29C27 12 44 5 60 11c23 0 24 28 25 41 2 15 12 24 2 38Z"/>
++    <path fill="#533047" d="M24 49C18 28 35 7 55 14 38 17 31 29 24 49Zm55 15c-1-25-12-39-16-45 17 11 20 34 16 45Z"/>
++    <path fill="#b95e46" d="M41 61h20l2 16 11 8-21 13-25-12 12-9Z"/>
++    <path fill="#f1708a" d="M9 103c4-17 13-23 30-27 4 10 21 10 24 0 17 4 26 11 30 27Z"/>
++    <path fill="#e58f67" d="M30 45c-9-6-9 10 1 11 4 13 15 18 21 18 8 0 18-8 21-19 10-5 6-17 0-11l-2-9C60 34 52 27 49 22c-2 8-11 16-19 18Z"/>
++    <path fill="none" stroke="#502234" stroke-width="2.2" stroke-linecap="round" d="M36 42q4-3 9-1m12 0q5-2 9 1"/>
++    <g fill="#321e2b"><ellipse cx="41" cy="48" rx="2" ry="2.8"/><ellipse cx="62" cy="48" rx="2" ry="2.8"/></g>
++    <path fill="none" stroke="#ba6047" stroke-width="1.5" stroke-linecap="round" d="m51 49-2 6 3 1"/>
++    <path fill="#a33e47" d="M44 60q7 2 15-1-6 12-15 1Z"/>
++    <path fill="#fff6e8" d="M45 60q7 1 13-1-5 6-13 1Z"/>
++    <path fill="none" stroke="#ffcc68" stroke-width="2.3" d="M28 54c-6 11 5 14 5 6m42-6c6 11-5 14-5 6"/>
++    <path fill="none" stroke="#ffb7bf" stroke-width="2" d="M35 77q14 21 32 0"/>
++  </g>
++</svg>

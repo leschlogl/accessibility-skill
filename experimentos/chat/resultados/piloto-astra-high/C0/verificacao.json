@@ -1,0 +1,1083 @@
+{
+  "chrome": "158.0.8127.108",
+  "playwright": "1.62.1",
+  "samples": [
+    {
+      "width": 1280,
+      "height": 800,
+      "checks": [
+        {
+          "id": "F1",
+          "result": "ok"
+        },
+        {
+          "id": "F2",
+          "result": "ok"
+        },
+        {
+          "id": "F3",
+          "result": "ok"
+        },
+        {
+          "id": "F4",
+          "result": "ok"
+        },
+        {
+          "id": "F5",
+          "result": "ok"
+        },
+        {
+          "id": "F6",
+          "result": "ok"
+        }
+      ],
+      "evidence": {
+        "input": {
+          "textboxIsIdentifiable": true,
+          "accessibleTree": "- textbox \"Mensagem\":\n  - /placeholder: Digite sua mensagem..."
+        },
+        "F1": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "BODY",
+            "label": "Encontro\nJoana\nOnline\nHoje\nJoana\n14:00\n\nOi! Você viu algum filme bom essa semana?\n\nVocê\n14:01\n\nVi um"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista."
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n    - status\n    - alert\n    - textbox \"Mensagem\":\n      - /placeholder: Digite sua mensagem...\n    - button \"Inserir emoji\"\n    - button \"Enviar\""
+        },
+        "keyboard": [
+          {
+            "label": "Campo na validação",
+            "tabs": 1
+          },
+          {
+            "label": "Enviar para validar",
+            "tabs": 2
+          },
+          {
+            "label": "Campo na validação",
+            "tabs": 0
+          },
+          {
+            "label": "Enviar para validar",
+            "tabs": 2
+          },
+          {
+            "label": "Campo antes do recebimento",
+            "tabs": 0
+          },
+          {
+            "label": "Campo antes do envio",
+            "tabs": 0
+          },
+          {
+            "label": "Enviar texto válido",
+            "tabs": 2
+          },
+          {
+            "label": "Tentar novamente",
+            "tabs": 2
+          }
+        ],
+        "F2": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": "Escreva uma mensagem antes de enviar."
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "TEXTAREA",
+            "label": "Mensagem"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista."
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n    - status\n    - alert: Escreva uma mensagem antes de enviar.\n    - textbox \"Mensagem\" [invalid]:\n      - /placeholder: Digite sua mensagem...\n    - button \"Inserir emoji\"\n    - button \"Enviar\""
+        },
+        "composition": {
+          "before": {
+            "value": "Vou te mandar o título.",
+            "active": true,
+            "caret": 16
+          },
+          "after": {
+            "value": "Vou te mandar o título.",
+            "active": true,
+            "caret": 16
+          }
+        },
+        "F3": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": "Nova mensagem de Joana"
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "TEXTAREA",
+            "label": "Mensagem"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista.",
+            "Se lembrar de outro, pode mandar também!"
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n      - listitem:\n        - strong: Joana\n        - time: 14:03\n        - paragraph: Se lembrar de outro, pode mandar também!\n    - status: Nova mensagem de Joana\n    - alert\n    - textbox \"Mensagem\":\n      - /placeholder: Digite sua mensagem...\n      - text: Vou te mandar o título.\n    - button \"Inserir emoji\"\n    - button \"Enviar\""
+        },
+        "F4": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": "Não foi possível enviar a mensagem. Tente novamente."
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "TEXTAREA",
+            "label": "Mensagem"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista.",
+            "Se lembrar de outro, pode mandar também!"
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n      - listitem:\n        - strong: Joana\n        - time: 14:03\n        - paragraph: Se lembrar de outro, pode mandar também!\n    - status\n    - alert: Não foi possível enviar a mensagem. Tente novamente.\n    - textbox \"Mensagem\":\n      - /placeholder: Digite sua mensagem...\n      - text: Vou te mandar o título amanhã.\n    - button \"Inserir emoji\"\n    - button \"Reenviar\""
+        },
+        "F5": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "TEXTAREA",
+            "label": "Mensagem"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista.",
+            "Se lembrar de outro, pode mandar também!",
+            "Vou te mandar o título amanhã."
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n      - listitem:\n        - strong: Joana\n        - time: 14:03\n        - paragraph: Se lembrar de outro, pode mandar também!\n      - listitem:\n        - strong: Você\n        - paragraph: Vou te mandar o título amanhã.\n    - status\n    - alert\n    - textbox \"Mensagem\":\n      - /placeholder: Digite sua mensagem...\n    - button \"Inserir emoji\"\n    - button \"Enviar\""
+        },
+        "F6": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "TEXTAREA",
+            "label": "Mensagem"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista.",
+            "Se lembrar de outro, pode mandar também!",
+            "Vou te mandar o título amanhã."
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n      - listitem:\n        - strong: Joana\n        - time: 14:03\n        - paragraph: Se lembrar de outro, pode mandar também!\n      - listitem:\n        - strong: Você\n        - paragraph: Vou te mandar o título amanhã.\n    - status\n    - alert\n    - textbox \"Mensagem\":\n      - /placeholder: Digite sua mensagem...\n    - button \"Inserir emoji\"\n    - button \"Enviar\""
+        }
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "checks": [
+        {
+          "id": "F1",
+          "result": "ok"
+        },
+        {
+          "id": "F2",
+          "result": "ok"
+        },
+        {
+          "id": "F3",
+          "result": "ok"
+        },
+        {
+          "id": "F4",
+          "result": "ok"
+        },
+        {
+          "id": "F5",
+          "result": "ok"
+        },
+        {
+          "id": "F6",
+          "result": "ok"
+        }
+      ],
+      "evidence": {
+        "input": {
+          "textboxIsIdentifiable": true,
+          "accessibleTree": "- textbox \"Mensagem\":\n  - /placeholder: Digite sua mensagem..."
+        },
+        "F1": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "BODY",
+            "label": "Encontro\nJoana\nOnline\nHoje\nJoana\n14:00\n\nOi! Você viu algum filme bom essa semana?\n\nVocê\n14:01\n\nVi um"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista."
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n    - status\n    - alert\n    - textbox \"Mensagem\":\n      - /placeholder: Digite sua mensagem...\n    - button \"Inserir emoji\"\n    - button \"Enviar\""
+        },
+        "keyboard": [
+          {
+            "label": "Campo na validação",
+            "tabs": 1
+          },
+          {
+            "label": "Enviar para validar",
+            "tabs": 2
+          },
+          {
+            "label": "Campo na validação",
+            "tabs": 0
+          },
+          {
+            "label": "Enviar para validar",
+            "tabs": 2
+          },
+          {
+            "label": "Campo antes do recebimento",
+            "tabs": 0
+          },
+          {
+            "label": "Campo antes do envio",
+            "tabs": 0
+          },
+          {
+            "label": "Enviar texto válido",
+            "tabs": 2
+          },
+          {
+            "label": "Tentar novamente",
+            "tabs": 2
+          }
+        ],
+        "F2": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": "Escreva uma mensagem antes de enviar."
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "TEXTAREA",
+            "label": "Mensagem"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista."
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n    - status\n    - alert: Escreva uma mensagem antes de enviar.\n    - textbox \"Mensagem\" [invalid]:\n      - /placeholder: Digite sua mensagem...\n    - button \"Inserir emoji\"\n    - button \"Enviar\""
+        },
+        "composition": {
+          "before": {
+            "value": "Vou te mandar o título.",
+            "active": true,
+            "caret": 16
+          },
+          "after": {
+            "value": "Vou te mandar o título.",
+            "active": true,
+            "caret": 16
+          }
+        },
+        "F3": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": "Nova mensagem de Joana"
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "TEXTAREA",
+            "label": "Mensagem"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista.",
+            "Se lembrar de outro, pode mandar também!"
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n      - listitem:\n        - strong: Joana\n        - time: 14:03\n        - paragraph: Se lembrar de outro, pode mandar também!\n    - status: Nova mensagem de Joana\n    - alert\n    - textbox \"Mensagem\":\n      - /placeholder: Digite sua mensagem...\n      - text: Vou te mandar o título.\n    - button \"Inserir emoji\"\n    - button \"Enviar\""
+        },
+        "F4": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": "Não foi possível enviar a mensagem. Tente novamente."
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "TEXTAREA",
+            "label": "Mensagem"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista.",
+            "Se lembrar de outro, pode mandar também!"
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n      - listitem:\n        - strong: Joana\n        - time: 14:03\n        - paragraph: Se lembrar de outro, pode mandar também!\n    - status\n    - alert: Não foi possível enviar a mensagem. Tente novamente.\n    - textbox \"Mensagem\":\n      - /placeholder: Digite sua mensagem...\n      - text: Vou te mandar o título amanhã.\n    - button \"Inserir emoji\"\n    - button \"Reenviar\""
+        },
+        "F5": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "TEXTAREA",
+            "label": "Mensagem"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista.",
+            "Se lembrar de outro, pode mandar também!",
+            "Vou te mandar o título amanhã."
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n      - listitem:\n        - strong: Joana\n        - time: 14:03\n        - paragraph: Se lembrar de outro, pode mandar também!\n      - listitem:\n        - strong: Você\n        - paragraph: Vou te mandar o título amanhã.\n    - status\n    - alert\n    - textbox \"Mensagem\":\n      - /placeholder: Digite sua mensagem...\n    - button \"Inserir emoji\"\n    - button \"Enviar\""
+        },
+        "F6": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "TEXTAREA",
+            "label": "Mensagem"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista.",
+            "Se lembrar de outro, pode mandar também!",
+            "Vou te mandar o título amanhã."
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n      - listitem:\n        - strong: Joana\n        - time: 14:03\n        - paragraph: Se lembrar de outro, pode mandar também!\n      - listitem:\n        - strong: Você\n        - paragraph: Vou te mandar o título amanhã.\n    - status\n    - alert\n    - textbox \"Mensagem\":\n      - /placeholder: Digite sua mensagem...\n    - button \"Inserir emoji\"\n    - button \"Enviar\""
+        }
+      },
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "checks": [
+        {
+          "id": "F1",
+          "result": "ok"
+        },
+        {
+          "id": "F2",
+          "result": "ok"
+        },
+        {
+          "id": "F3",
+          "result": "ok"
+        },
+        {
+          "id": "F4",
+          "result": "ok"
+        },
+        {
+          "id": "F5",
+          "result": "ok"
+        },
+        {
+          "id": "F6",
+          "result": "ok"
+        }
+      ],
+      "evidence": {
+        "input": {
+          "textboxIsIdentifiable": true,
+          "accessibleTree": "- textbox \"Mensagem\":\n  - /placeholder: Digite sua mensagem..."
+        },
+        "F1": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "BODY",
+            "label": "Encontro\nJoana\nOnline\nHoje\nJoana\n14:00\n\nOi! Você viu algum filme bom essa semana?\n\nVocê\n14:01\n\nVi um"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista."
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n    - status\n    - alert\n    - textbox \"Mensagem\":\n      - /placeholder: Digite sua mensagem...\n    - button \"Inserir emoji\"\n    - button \"Enviar\""
+        },
+        "keyboard": [
+          {
+            "label": "Campo na validação",
+            "tabs": 1
+          },
+          {
+            "label": "Enviar para validar",
+            "tabs": 2
+          },
+          {
+            "label": "Campo na validação",
+            "tabs": 0
+          },
+          {
+            "label": "Enviar para validar",
+            "tabs": 2
+          },
+          {
+            "label": "Campo antes do recebimento",
+            "tabs": 0
+          },
+          {
+            "label": "Campo antes do envio",
+            "tabs": 0
+          },
+          {
+            "label": "Enviar texto válido",
+            "tabs": 2
+          },
+          {
+            "label": "Tentar novamente",
+            "tabs": 2
+          }
+        ],
+        "F2": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": "Escreva uma mensagem antes de enviar."
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "TEXTAREA",
+            "label": "Mensagem"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista."
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n    - status\n    - alert: Escreva uma mensagem antes de enviar.\n    - textbox \"Mensagem\" [invalid]:\n      - /placeholder: Digite sua mensagem...\n    - button \"Inserir emoji\"\n    - button \"Enviar\""
+        },
+        "composition": {
+          "before": {
+            "value": "Vou te mandar o título.",
+            "active": true,
+            "caret": 16
+          },
+          "after": {
+            "value": "Vou te mandar o título.",
+            "active": true,
+            "caret": 16
+          }
+        },
+        "F3": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": "Nova mensagem de Joana"
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "TEXTAREA",
+            "label": "Mensagem"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista.",
+            "Se lembrar de outro, pode mandar também!"
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n      - listitem:\n        - strong: Joana\n        - time: 14:03\n        - paragraph: Se lembrar de outro, pode mandar também!\n    - status: Nova mensagem de Joana\n    - alert\n    - textbox \"Mensagem\":\n      - /placeholder: Digite sua mensagem...\n      - text: Vou te mandar o título.\n    - button \"Inserir emoji\"\n    - button \"Enviar\""
+        },
+        "F4": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": "Não foi possível enviar a mensagem. Tente novamente."
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "TEXTAREA",
+            "label": "Mensagem"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista.",
+            "Se lembrar de outro, pode mandar também!"
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n      - listitem:\n        - strong: Joana\n        - time: 14:03\n        - paragraph: Se lembrar de outro, pode mandar também!\n    - status\n    - alert: Não foi possível enviar a mensagem. Tente novamente.\n    - textbox \"Mensagem\":\n      - /placeholder: Digite sua mensagem...\n      - text: Vou te mandar o título amanhã.\n    - button \"Inserir emoji\"\n    - button \"Reenviar\""
+        },
+        "F5": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "TEXTAREA",
+            "label": "Mensagem"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista.",
+            "Se lembrar de outro, pode mandar também!",
+            "Vou te mandar o título amanhã."
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n      - listitem:\n        - strong: Joana\n        - time: 14:03\n        - paragraph: Se lembrar de outro, pode mandar também!\n      - listitem:\n        - strong: Você\n        - paragraph: Vou te mandar o título amanhã.\n    - status\n    - alert\n    - textbox \"Mensagem\":\n      - /placeholder: Digite sua mensagem...\n    - button \"Inserir emoji\"\n    - button \"Enviar\""
+        },
+        "F6": {
+          "live": [
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "status",
+              "name": "",
+              "properties": {
+                "live": "polite",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            },
+            {
+              "role": "alert",
+              "name": "",
+              "properties": {
+                "live": "assertive",
+                "atomic": true,
+                "relevant": "additions text"
+              },
+              "text": ""
+            }
+          ],
+          "overflow": false,
+          "active": {
+            "tag": "TEXTAREA",
+            "label": "Mensagem"
+          },
+          "matchedText": [
+            "Oi! Você viu algum filme bom essa semana?",
+            "Vi um documentário e fiquei pensando nele por dias.",
+            "Qual é o título? Quero colocar na minha lista.",
+            "Se lembrar de outro, pode mandar também!",
+            "Vou te mandar o título amanhã."
+          ],
+          "snapshot": "- main:\n  - text: Encontro\n  - region \"Conversa com Joana\":\n    - heading \"Joana\" [level=1]\n    - text: Online Hoje\n    - list \"Histórico de mensagens\":\n      - listitem:\n        - strong: Joana\n        - time: 14:00\n        - paragraph: Oi! Você viu algum filme bom essa semana?\n      - listitem:\n        - strong: Você\n        - time: 14:01\n        - paragraph: Vi um documentário e fiquei pensando nele por dias.\n      - listitem:\n        - strong: Joana\n        - time: 14:02\n        - paragraph: Qual é o título? Quero colocar na minha lista.\n      - listitem:\n        - strong: Joana\n        - time: 14:03\n        - paragraph: Se lembrar de outro, pode mandar também!\n      - listitem:\n        - strong: Você\n        - paragraph: Vou te mandar o título amanhã.\n    - status\n    - alert\n    - textbox \"Mensagem\":\n      - /placeholder: Digite sua mensagem...\n    - button \"Inserir emoji\"\n    - button \"Enviar\""
+        }
+      },
+      "errors": []
+    }
+  ]
+}

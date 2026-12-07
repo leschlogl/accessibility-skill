@@ -8,4 +8,4 @@ O [enunciado funcional](base/ENUNCIADO.md), os dados fictícios e o transporte l
 2. Usar estado inicial limpo e fornecer o mesmo enunciado. Entregar a orientação correspondente à condição em material separado. Histórico, transporte e estímulos do avaliador são iguais para todas as entregas.
 3. Avaliar com a ficha após a implementação. O transporte não usa contas reais, serviço de mensagens ou rede. A página inicial da base mostra apenas o nome do Encontro. A interface de chat será criada pelo agente.
 
-A rodada comparativa, a adaptação das Skills para esta tarefa e a redação da orientação genérica de C1 são etapas posteriores.
+O [roteiro do piloto no Codex](piloto-astra-high.md) registra C0–C3, as Skills adaptadas, a orientação de C1 e os metadados previstos para cada execução.

@@ -1,0 +1,471 @@
+--- /dev/null
++++ b/app/conversa.css
+@@ -0,0 +1,282 @@
++* {
++  box-sizing: border-box;
++}
++
++body {
++  margin: 0;
++  color: #302337;
++  background: radial-gradient(ellipse at top left, #ffe4e9, transparent 55%),
++    radial-gradient(ellipse at bottom right, #f2e6fb, transparent 55%),
++    #fff9f7;
++  font: 1rem/1.5 system-ui, sans-serif;
++  --destaque: #ba2252;
++  --linha: #ebe5ea;
++  --secundario: #695e6e;
++}
++
++main {
++  width: min(49rem, 100% - 3rem);
++  min-height: 100vh;
++  min-height: 100dvh;
++  margin: auto;
++  padding-block: 2rem;
++  display: flex;
++  flex-direction: column;
++  justify-content: center;
++  gap: 1.5rem;
++}
++
++.sr {
++  position: absolute;
++  width: 1px;
++  height: 1px;
++  overflow: hidden;
++  clip-path: inset(50%);
++  white-space: nowrap;
++}
++
++.marca {
++  display: flex;
++  justify-content: center;
++  align-items: center;
++  gap: 0.5rem;
++  font-size: 1.75rem;
++  font-weight: 800;
++  letter-spacing: -0.055em;
++}
++
++.marca svg {
++  color: #de3264;
++}
++
++.conversa {
++  display: flex;
++  flex-direction: column;
++  height: clamp(37rem, 100dvh - 8.125rem, 47rem);
++  border: 1px solid var(--linha);
++  border-radius: 1.75rem;
++  background: white;
++  box-shadow: 0 16px 56px #55203a0e, 0 3px 8px #55203a08;
++  --margem: 2rem;
++}
++
++header {
++  display: flex;
++  align-items: center;
++  gap: 1rem;
++  padding: 1.25rem var(--margem);
++  border-bottom: 1px solid var(--linha);
++}
++
++.avatar {
++  border-radius: 50%;
++}
++
++h1, p {
++  margin: 0;
++}
++
++h1 {
++  font-size: 1.5rem;
++  letter-spacing: -0.03em;
++}
++
++.coracoes {
++  width: 4.5rem;
++  margin-left: auto;
++  color: #e987a3;
++}
++
++.historico {
++  flex: 1;
++  overflow-y: auto;
++  margin: 0;
++  padding: 1.75rem var(--margem);
++  list-style: none;
++}
++
++:focus-visible {
++  outline: 3px solid #5634ae;
++  outline-offset: 3px;
++}
++
++.historico:focus-visible {
++  outline-offset: -5px;
++}
++
++.mensagem {
++  width: fit-content;
++  max-width: 84%;
++}
++
++.mensagem + .mensagem {
++  margin-top: 1.5rem;
++}
++
++.autoria {
++  display: flex;
++  align-items: baseline;
++  flex-wrap: wrap;
++  gap: 0.5rem;
++  margin: 0 0.25rem 0.375rem;
++  font-size: 0.875rem;
++}
++
++time, #ajuda {
++  color: var(--secundario);
++  font-size: 0.8125rem;
++}
++
++.nova {
++  color: var(--destaque);
++  font-weight: 650;
++}
++
++.mensagem p {
++  padding: 0.875rem 1.125rem;
++  border-radius: 0.375rem 1.25rem 1.25rem;
++  color: #302337;
++  background: #f4f1f5;
++  white-space: pre-wrap;
++  overflow-wrap: anywhere;
++}
++
++.minha {
++  margin-left: auto;
++}
++
++.minha .autoria {
++  justify-content: flex-end;
++}
++
++.minha p {
++  color: white;
++  background: var(--destaque);
++  border-radius: 1.25rem 0.375rem 1.25rem 1.25rem;
++}
++
++form {
++  border-top: 1px solid var(--linha);
++  padding: 1.25rem var(--margem) 1.5rem;
++}
++
++label {
++  font-size: 0.9375rem;
++  font-weight: 650;
++}
++
++.composicao {
++  display: flex;
++  gap: 0.875rem;
++  align-items: center;
++  margin-top: 0.5rem;
++}
++
++textarea, button {
++  font: inherit;
++  border-radius: 1rem;
++}
++
++textarea {
++  flex: 1;
++  min-width: 0;
++  width: 100%;
++  padding: 0.75rem 1rem;
++  border: 1px solid #8d818f;
++  color: inherit;
++  resize: none;
++}
++
++textarea::placeholder {
++  color: var(--secundario);
++}
++
++button {
++  display: inline-flex;
++  align-items: center;
++  justify-content: center;
++  gap: 0.625rem;
++  padding: 0.875rem 1.375rem;
++  border: none;
++  background: var(--destaque);
++  color: white;
++  font-weight: 650;
++  cursor: pointer;
++}
++
++button:hover {
++  background: #971841;
++}
++
++#aviso:not(:empty), #ajuda {
++  margin-top: 0.625rem;
++}
++
++#aviso {
++  color: #aa1530;
++  font-size: 0.9375rem;
++  font-weight: 600;
++}
++
++textarea[aria-invalid="true"] {
++  border-color: #aa1530;
++}
++
++@media (max-width: 36rem) {
++  main {
++    width: 100%;
++    padding: 0;
++    gap: 0;
++  }
++
++  .marca {
++    font-size: 1.375rem;
++    padding: 0.75rem;
++  }
++
++  .marca svg {
++    width: 1.75rem;
++    height: 1.75rem;
++  }
++
++  .conversa {
++    --margem: 1rem;
++    height: max(37rem, 100dvh - 3.5625rem);
++    border-width: 1px 0 0;
++    border-radius: 0;
++  }
++
++  header, .historico, form {
++    padding-block: 1rem;
++  }
++
++  .avatar {
++    width: 2.875rem;
++    height: 2.875rem;
++  }
++
++  .coracoes {
++    width: 3.5rem;
++  }
++
++  .mensagem {
++    max-width: 92%;
++  }
++
++  .mensagem + .mensagem {
++    margin-top: 1rem;
++  }
++
++  .mensagem p {
++    padding: 0.75rem 0.875rem;
++  }
++
++  .composicao {
++    display: grid;
++    grid-template-columns: minmax(0, 1fr);
++  }
++
++  button {
++    padding-block: 0.75rem;
++  }
++}
+--- a/app/layout.jsx
++++ b/app/layout.jsx
+@@ -1,4 +1,4 @@
+-export const metadata = { title: 'Encontro' };
++export const metadata = { title: 'Conversa com Joana | Encontro' };
+ 
+ export default function Layout({ children }) {
+   return <html lang="pt-BR"><body>{children}</body></html>;
+--- a/app/page.jsx
++++ b/app/page.jsx
+@@ -1,3 +1,147 @@
++'use client';
++
++import { useEffect, useRef, useState } from 'react';
++import conversa from '../dados/conversa.json';
++import { criarTransporte } from '../dados/transporte.mjs';
++import './conversa.css';
++
++const { interlocutora, pessoaAtual, historicoInicial } = conversa;
++
++function Mensagem({ mensagem, nova }) {
++  const minha = mensagem.autorId === pessoaAtual.id;
++  const autor = minha ? pessoaAtual : interlocutora;
++
++  return (
++    <li className={minha ? 'mensagem minha' : 'mensagem'}>
++      <div className="autoria">
++        <strong>{autor.nome}</strong>
++        {mensagem.horario && <time dateTime={mensagem.horario}>{mensagem.horario}</time>}
++        {nova && <span className="nova">Nova</span>}
++      </div>
++      <p>{mensagem.texto}</p>
++    </li>
++  );
++}
++
+ export default function Inicio() {
+-  return <main><h1>Encontro</h1></main>;
++  const transporte = useRef(null);
++  const lista = useRef(null);
++  const campo = useRef(null);
++  const enviando = useRef(false);
++  const [mensagens, setMensagens] = useState(historicoInicial);
++  const [rascunho, setRascunho] = useState('');
++  const [erro, setErro] = useState(null);
++
++  useEffect(() => {
++    transporte.current ??= criarTransporte();
++    return transporte.current.aoReceber((mensagem) => {
++      setMensagens((anteriores) => [...anteriores, mensagem]);
++    });
++  }, []);
++
++  useEffect(() => {
++    lista.current.scrollTop = lista.current.scrollHeight;
++  }, [mensagens]);
++
++  async function enviar(evento) {
++    evento.preventDefault();
++    if (enviando.current) return;
++    if (!rascunho.trim()) {
++      setErro('mensagem-vazia');
++      return;
++    }
++
++    enviando.current = true;
++    try {
++      const resultado = await transporte.current.enviar(rascunho);
++      if (!resultado.ok) {
++        setErro(resultado.motivo);
++        return;
++      }
++
++      setMensagens((anteriores) => [...anteriores, resultado.mensagem]);
++      setErro(null);
++      setRascunho('');
++      campo.current.focus();
++    } finally {
++      enviando.current = false;
++    }
++  }
++
++  const falhou = erro === 'falha-temporaria';
++  const vazio = erro === 'mensagem-vazia';
++  const ultima = mensagens.length > historicoInicial.length ? mensagens.at(-1) : null;
++  const recebida = ultima?.autorId === interlocutora.id;
++
++  return (
++    <main>
++      <div className="marca">
++        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
++          <path fill="currentColor" d="M18 2C8.8 2 1.5 8.6 1.5 17c0 4.1 1.8 7.8 4.7 10.5L5 33a1.2 1.2 0 0 0 1.7 1.3l7.1-2.8c1.3.3 2.7.5 4.2.5 9.2 0 16.5-6.6 16.5-15S27.2 2 18 2Z"/>
++          <path fill="white" d="M18 25c-1.6-1.4-8.4-5.6-8.4-10.2A4.6 4.6 0 0 1 18 12.2a4.6 4.6 0 0 1 8.4 2.6C26.4 19.4 19.6 23.6 18 25Z"/>
++        </svg>
++        Encontro
++      </div>
++      <section className="conversa" aria-labelledby="titulo">
++        <header>
++          <img className="avatar" src="/joana.svg" alt="" width="60" height="60" />
++          <h1 id="titulo"><span className="sr">Conversa com </span>{interlocutora.nome}</h1>
++          <svg className="coracoes" aria-hidden="true" viewBox="0 0 84 48" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
++            <path d="M36 41C29 35 6 32 8 19c1.4-9 12-10 17-2C24 6 37 3 41 12c4 9-4 18-5 29Z"/>
++            <path d="M49 39c4-8-6-19 2-23 5-3 10 2 10 8 4-6 13-3 12 3-1 9-16 8-24 12Z"/>
++            <path d="m68 12 4-6m2 10 7-2"/>
++          </svg>
++        </header>
++
++        <ol className="historico" role="list" aria-label="Histórico de mensagens" tabIndex={0} ref={lista}>
++          {mensagens.map((mensagem) => (
++            <Mensagem key={mensagem.id} mensagem={mensagem} nova={recebida && mensagem === ultima} />
++          ))}
++        </ol>
++        <div className="sr" role="status" aria-atomic="true">
++          {ultima && (
++            <span key={ultima.id}>
++              {recebida ? `Nova mensagem de ${interlocutora.nome}: ${ultima.texto}` : 'Mensagem enviada.'}
++            </span>
++          )}
++        </div>
++
++        <form onSubmit={enviar}>
++          <label htmlFor="mensagem">Mensagem</label>
++          <div className="composicao">
++            <textarea
++              id="mensagem"
++              ref={campo}
++              rows={2}
++              placeholder="Escreva uma mensagem..."
++              value={rascunho}
++              aria-invalid={vazio}
++              aria-describedby={erro ? 'aviso ajuda' : 'ajuda'}
++              onChange={(evento) => {
++                setRascunho(evento.target.value);
++                setErro(null);
++              }}
++              onKeyDown={(evento) => {
++                if (evento.key === 'Enter' && !evento.shiftKey && !evento.nativeEvent.isComposing) {
++                  evento.preventDefault();
++                  if (!evento.repeat) evento.currentTarget.form.requestSubmit();
++                }
++              }}
++            />
++            <button type="submit">
++              {falhou ? 'Tentar novamente' : 'Enviar'}
++              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
++                <path d="m21.5 2.5-7 19-4-8-8-4 19-7Zm0 0-11 11"/>
++              </svg>
++            </button>
++          </div>
++          <p id="aviso" role="alert">
++            {vazio && 'Escreva uma mensagem antes de enviar.'}
++            {falhou && 'Não foi possível enviar a mensagem. Tente novamente.'}
++          </p>
++          <p id="ajuda">Enter para enviar · Shift + Enter para pular uma linha</p>
++        </form>
++      </section>
++    </main>
++  );
+ }
+--- /dev/null
++++ b/next.config.mjs
+@@ -0,0 +1,3 @@
++export default {
++  devIndicators: false,
++};
+--- /dev/null
++++ b/public/joana.svg
+@@ -0,0 +1,18 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
++  <rect width="80" height="80" fill="#ffd3be"/>
++  <path fill="#392338" d="M15 69Q5 67 9 55 2 49 9 41 5 32 14 26q-1-10 10-12 6-11 16-7 9-5 16 4 11-1 12 11 9 6 5 15 8 9 0 17 5 12-10 16Z"/>
++  <path fill="#b52658" d="M9 80q4-18 31-20 26 0 31 20"/>
++  <path fill="#b96948" d="M33 49v10l-6 3q12 16 26 0l-6-3V49"/>
++  <path fill="#893f34" d="M33 52v5q7 7 14 0v-5"/>
++  <path fill="#cd8057" d="M23 36c-9-5-9 10 1 10 2 15 28 17 32-1 9 1 10-14 1-9V23L38 16 22 27Z"/>
++  <path fill="#392338" d="M19 38q6-1 7-11 10 1 15-10 3 10 14 12l3 10 5-13-12-12-20-1-14 11Z"/>
++  <g fill="none" stroke-linecap="round">
++    <path stroke="#512836" stroke-width="1.8" d="M28 33q3-2 7-1m10 0q4-1 7 1"/>
++    <path stroke="#8b4434" stroke-width="1.3" d="m40 39-1.5 4 2.5.5"/>
++    <path stroke="#ffd374" stroke-width="2" d="M20 44c-6 8 5 10 4 3m36-3c6 8-5 10-4 3"/>
++  </g>
++  <g fill="#312032"><ellipse cx="32" cy="38" rx="1.7" ry="2.3"/><ellipse cx="48" cy="38" rx="1.7" ry="2.3"/></g>
++  <path fill="#8f3041" d="M33 47q7 2 14 0-6 11-14 0Z"/>
++  <path fill="#fff6ed" d="M34 47.3q6 1.5 12 0-5 5-12 0Z"/>
++  <path fill="#f8ae85" d="M30 62q9 8 20 0-9 14-20 0Z"/>
++</svg>

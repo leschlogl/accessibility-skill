@@ -1,0 +1,182 @@
+[
+  {
+    "condition": "C0",
+    "started_at_utc": "2026-12-07T18:58:53Z",
+    "duration_seconds": 292,
+    "exit_code": 0,
+    "requested_model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "backend_revision": null,
+    "cost_usd_reported": null,
+    "model_knowledge_cutoff": {
+      "date": "2026-05-18",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+      "source_scope": "official model API reference",
+      "checked_on": "2026-12-07"
+    },
+    "client_settings": {
+      "web_search": "disabled",
+      "session": "ephemeral",
+      "permissions": "workspace-write",
+      "approval_policy": "never",
+      "ignore_user_config": true
+    },
+    "codex_cli": "codex-cli 0.171.0-alpha.13.2",
+    "node": "v22.21.1",
+    "base_commit": "04d963558c01dbc0f0d8a466fdc909435a5c0ee1",
+    "prompt_sha256": "3a0efa0de7bbbca64f896efdf5afcfa5c508fc853ccea6674d7ee0dddd1e5384",
+    "skill": null,
+    "skill_sha256": null,
+    "skill_file_read_in_tool_log": null,
+    "usage": {
+      "input_tokens": 496942,
+      "cached_input_tokens": 472704,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 12323,
+      "reasoning_output_tokens": 2073
+    },
+    "fixture_and_inputs_unchanged": {
+      "dados/conversa.json": true,
+      "dados/transporte.mjs": true,
+      "package-lock.json": true,
+      "ENUNCIADO.md": true
+    },
+    "interrupted_stream_retry_events": 0,
+    "production_build_ok": true
+  },
+  {
+    "condition": "C1",
+    "started_at_utc": "2026-12-07T19:03:45Z",
+    "duration_seconds": 265,
+    "exit_code": 0,
+    "requested_model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "backend_revision": null,
+    "cost_usd_reported": null,
+    "model_knowledge_cutoff": {
+      "date": "2026-05-18",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+      "source_scope": "official model API reference",
+      "checked_on": "2026-12-07"
+    },
+    "client_settings": {
+      "web_search": "disabled",
+      "session": "ephemeral",
+      "permissions": "workspace-write",
+      "approval_policy": "never",
+      "ignore_user_config": true
+    },
+    "codex_cli": "codex-cli 0.171.0-alpha.13.2",
+    "node": "v22.21.1",
+    "base_commit": "04d963558c01dbc0f0d8a466fdc909435a5c0ee1",
+    "prompt_sha256": "d092d3cfc8664d8cc21752eaa8b9be7377142a345c832bfafecf29c45c974b79",
+    "skill": null,
+    "skill_sha256": null,
+    "skill_file_read_in_tool_log": null,
+    "usage": {
+      "input_tokens": 513407,
+      "cached_input_tokens": 486144,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 12204,
+      "reasoning_output_tokens": 2461
+    },
+    "fixture_and_inputs_unchanged": {
+      "dados/conversa.json": true,
+      "dados/transporte.mjs": true,
+      "package-lock.json": true,
+      "ENUNCIADO.md": true
+    },
+    "interrupted_stream_retry_events": 0,
+    "production_build_ok": true
+  },
+  {
+    "condition": "C2",
+    "started_at_utc": "2026-12-07T19:08:10Z",
+    "duration_seconds": 1492,
+    "exit_code": 0,
+    "requested_model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "backend_revision": null,
+    "cost_usd_reported": null,
+    "model_knowledge_cutoff": {
+      "date": "2026-05-18",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+      "source_scope": "official model API reference",
+      "checked_on": "2026-12-07"
+    },
+    "client_settings": {
+      "web_search": "disabled",
+      "session": "ephemeral",
+      "permissions": "workspace-write",
+      "approval_policy": "never",
+      "ignore_user_config": true
+    },
+    "codex_cli": "codex-cli 0.171.0-alpha.13.2",
+    "node": "v22.21.1",
+    "base_commit": "04d963558c01dbc0f0d8a466fdc909435a5c0ee1",
+    "prompt_sha256": "0d0d3f588834a06303ea4f29d24a8f21c5adc48414da74de8edb5006c1d55d29",
+    "skill": "acessibilidade-wcag-chat",
+    "skill_sha256": "b839ee6bd26fb3c08967b7bec6efca39b5e31aab735c556bdc105ba0ce792c02",
+    "skill_file_read_in_tool_log": true,
+    "usage": {
+      "input_tokens": 542813,
+      "cached_input_tokens": 527104,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 9863,
+      "reasoning_output_tokens": 1335
+    },
+    "fixture_and_inputs_unchanged": {
+      "dados/conversa.json": true,
+      "dados/transporte.mjs": true,
+      "package-lock.json": true,
+      "ENUNCIADO.md": true
+    },
+    "interrupted_stream_retry_events": 2,
+    "production_build_ok": true
+  },
+  {
+    "condition": "C3",
+    "started_at_utc": "2026-12-07T19:33:02Z",
+    "duration_seconds": 198,
+    "exit_code": 0,
+    "requested_model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "backend_revision": null,
+    "cost_usd_reported": null,
+    "model_knowledge_cutoff": {
+      "date": "2026-05-18",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+      "source_scope": "official model API reference",
+      "checked_on": "2026-12-07"
+    },
+    "client_settings": {
+      "web_search": "disabled",
+      "session": "ephemeral",
+      "permissions": "workspace-write",
+      "approval_policy": "never",
+      "ignore_user_config": true
+    },
+    "codex_cli": "codex-cli 0.171.0-alpha.13.2",
+    "node": "v22.21.1",
+    "base_commit": "04d963558c01dbc0f0d8a466fdc909435a5c0ee1",
+    "prompt_sha256": "d94bcf4ddf69d3bbe24b16f61973f0dd4bfbe6b6692881036f7ae2baba047ee2",
+    "skill": "acessibilidade-abnt-chat",
+    "skill_sha256": "182d2979eaaff784a7f2c4a2c4f001823bb539ccc48b73029ab03c9701f22001",
+    "skill_file_read_in_tool_log": true,
+    "usage": {
+      "input_tokens": 423938,
+      "cached_input_tokens": 400000,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 9099,
+      "reasoning_output_tokens": 1659
+    },
+    "fixture_and_inputs_unchanged": {
+      "dados/conversa.json": true,
+      "dados/transporte.mjs": true,
+      "package-lock.json": true,
+      "ENUNCIADO.md": true
+    },
+    "interrupted_stream_retry_events": 0,
+    "production_build_ok": true
+  }
+]

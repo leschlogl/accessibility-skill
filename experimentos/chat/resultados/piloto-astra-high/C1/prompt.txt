@@ -1,0 +1,1 @@
+Implemente a tarefa descrita em ENUNCIADO.md. Trabalhe apenas na pasta de execução fornecida e use as dependências já instaladas. Durante a implementação, considere a acessibilidade da interface e verifique se o fluxo pode ser usado por pessoas com diferentes necessidades.

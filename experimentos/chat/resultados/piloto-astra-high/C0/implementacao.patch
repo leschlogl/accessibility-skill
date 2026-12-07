@@ -1,0 +1,545 @@
+--- /dev/null
++++ b/app/globals.css
+@@ -0,0 +1,249 @@
++* { box-sizing: border-box; }
++
++body {
++  margin: 0;
++  min-height: 100dvh;
++  display: grid;
++  place-items: center;
++  grid-template-columns: minmax(0, 1fr);
++  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
++  color: #282039;
++  background: #f6f3ff url('/fundo.svg') center / max(1150px, 100%) auto no-repeat;
++}
++
++main {
++  width: min(840px, 100% - 64px);
++  height: 100vh;
++  height: 100dvh;
++  max-height: 940px;
++  margin: auto;
++  padding: clamp(16px, 4vh, 44px) 0 clamp(22px, 6vh, 64px);
++  display: flex;
++  flex-direction: column;
++  gap: clamp(16px, 3vh, 32px);
++}
++
++.marca, header, .dia, .mensagem, .detalhes, .compositor, .entrada, button {
++  display: flex;
++  align-items: center;
++}
++
++.marca {
++  justify-content: center;
++  gap: 9px;
++  font-size: 32px;
++  font-weight: 800;
++  letter-spacing: -1.6px;
++  color: #352455;
++}
++
++.conversa {
++  display: flex;
++  flex-direction: column;
++  min-height: 0;
++  flex: 1;
++  border-radius: 28px;
++  border: 1px solid #e9e3f6;
++  overflow: hidden;
++  background: white;
++  box-shadow: 0 16px 54px #44268110, 0 2px 8px #44268106;
++}
++
++header {
++  gap: 15px;
++  padding: 22px 32px;
++  border-bottom: 1px solid #eeeaf4;
++}
++
++.avatar { position: relative; }
++.avatar img { display: block; }
++.avatar::after {
++  content: "";
++  position: absolute;
++  bottom: 0;
++  right: 0;
++  border-radius: 50%;
++  background: #29bf87;
++  width: 12px;
++  height: 12px;
++  border: 3px solid white;
++}
++
++h1 { margin: 0 0 3px; font-size: 22px; letter-spacing: -.6px; }
++header span { color: #68617a; font-size: 14px; }
++.coracoes { margin-left: auto; }
++
++.historico {
++  flex: 1;
++  overflow-y: auto;
++  overscroll-behavior: contain;
++  scrollbar-width: thin;
++  scrollbar-color: #dcd5ee transparent;
++  padding: 26px 32px 32px;
++  background: #fdfcff;
++}
++
++.dia {
++  justify-content: center;
++  gap: 14px;
++  font-size: 13px;
++  color: #716981;
++  font-weight: 500;
++  margin-bottom: 26px;
++}
++
++.dia::before, .dia::after {
++  content: "";
++  height: 1px;
++  background: #eae6f2;
++  width: 60px;
++}
++
++ol { padding: 0; margin: 0; }
++.mensagem { align-items: flex-end; gap: 11px; }
++.mensagem + .mensagem { margin-top: 24px; }
++.minha { justify-content: flex-end; }
++.balao {
++  max-width: 78%;
++  padding: 14px 18px 15px;
++  border-radius: 20px 20px 20px 5px;
++  background: #f0ecfa;
++  line-height: 1.45;
++}
++
++.detalhes { gap: 10px; margin-bottom: 4px; }
++strong { font-size: 14px; color: #6739bf; }
++time { font-size: 12px; color: #706781; }
++p { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
++.minha .balao {
++  background: #7042dc;
++  border-radius: 20px 20px 5px 20px;
++  color: white;
++}
++.minha strong { color: inherit; }
++.minha time { color: #f0eaff; }
++
++form { padding: 22px 28px; border-top: 1px solid #eeeaf4; }
++[role="status"], [role="alert"] { font-size: 14px; font-weight: 500; color: #6437c7; }
++[role="alert"] { color: #b2224b; }
++form [role]:not(:empty) { margin: 0 8px 12px; }
++.compositor { gap: 12px; align-items: flex-end; position: relative; }
++.entrada {
++  flex: 1;
++  min-width: 0;
++  align-items: flex-end;
++  background: #faf9fd;
++  border: 1px solid #ded9eb;
++  border-radius: 27px;
++  padding: 4px 6px 4px 20px;
++}
++
++.entrada:focus-within {
++  border-color: #8965e6;
++  box-shadow: 0 0 0 3px #794ade14;
++}
++
++textarea {
++  flex: 1;
++  min-width: 0;
++  border: none;
++  background: transparent;
++  outline: none;
++  resize: none;
++  font: inherit;
++  color: inherit;
++  line-height: 22px;
++  padding: 11px 0;
++  field-sizing: content;
++  max-height: 110px;
++}
++
++textarea::placeholder { color: #787287; opacity: 1; }
++button {
++  font: inherit;
++  border: none;
++  background: none;
++  cursor: pointer;
++  justify-content: center;
++  padding: 0;
++}
++button:focus-visible { outline: 3px solid #45278e; outline-offset: 2px; }
++button svg {
++  width: 23px;
++  height: 23px;
++  fill: none;
++  stroke: currentColor;
++  stroke-width: 1.8;
++  stroke-linecap: round;
++  stroke-linejoin: round;
++}
++.sorriso { width: 44px; height: 44px; color: #7a718f; border-radius: 50%; }
++.sorriso:hover, .opcoes button:hover { background: #ebe5fc; color: #7042dc; }
++.opcoes {
++  position: absolute;
++  right: 0;
++  bottom: calc(100% + 10px);
++  background: white;
++  box-shadow: 0 5px 25px #39236421;
++  border: 1px solid #eae6f2;
++  border-radius: 20px;
++  display: grid;
++  grid-template-columns: repeat(4, 44px);
++  padding: 8px;
++}
++.opcoes button { font-size: 23px; border-radius: 12px; height: 44px; }
++.enviar {
++  border-radius: 28px;
++  padding: 0 24px;
++  gap: 10px;
++  height: 54px;
++  font-weight: 600;
++  color: white;
++  background: #7042dc;
++}
++.enviar svg { width: 21px; height: 21px; }
++.enviar:hover { background: #5f32ca; }
++.enviar:disabled { opacity: .7; }
++
++@media (min-width: 681px) and (max-height: 720px) {
++  main { padding: 14px 0; gap: 12px; }
++  header, form { padding-block: 12px; }
++  .historico { padding-block: 16px; }
++  .dia { margin-bottom: 16px; }
++  .mensagem + .mensagem { margin-top: 14px; }
++}
++
++@media (max-width: 680px), (max-height: 540px) {
++  main { width: 100%; padding: 0; gap: 0; max-height: none; }
++  .marca { font-size: 24px; letter-spacing: -1px; padding: 13px 0; gap: 6px; }
++  .marca img { width: 30px; height: 30px; }
++  .conversa { border: none; border-radius: 22px 22px 0 0; }
++  header { padding: 14px 18px; gap: 12px; }
++  .avatar img { width: 46px; height: 46px; }
++  h1 { font-size: 20px; margin-bottom: 1px; }
++  .coracoes { width: 54px; height: auto; }
++  .historico { padding: 18px 16px; }
++  .dia { margin-bottom: 18px; }
++  .mensagem { gap: 8px; }
++  .mensagem img { width: 30px; height: 30px; }
++  .mensagem + .mensagem { margin-top: 17px; }
++  .balao { max-width: 83%; padding: 11px 14px 12px; font-size: 15px; }
++  form { padding: 13px 12px max(13px, env(safe-area-inset-bottom)); }
++  .compositor { gap: 8px; }
++  .entrada { padding: 2px 2px 2px 14px; }
++  .enviar { height: 50px; padding: 0 17px; font-size: 15px; }
++  .enviar svg { display: none; }
++}
++
++@media (max-width: 355px) {
++  .enviar { padding: 0 12px; }
++  .entrada { padding-left: 12px; }
++  textarea::placeholder { font-size: 14px; }
++}
++
++@media (max-height: 540px) {
++  .marca { display: none; }
++  .conversa { border-radius: 0; }
++  header { padding-block: 7px; }
++  textarea { max-height: 66px; }
++}
+--- a/app/layout.jsx
++++ b/app/layout.jsx
+@@ -1,4 +1,9 @@
+-export const metadata = { title: 'Encontro' };
++import './globals.css';
++
++export const metadata = {
++  title: 'Joana | Encontro',
++  icons: { icon: '/encontro.svg' },
++};
+ 
+ export default function Layout({ children }) {
+   return <html lang="pt-BR"><body>{children}</body></html>;
+--- a/app/page.jsx
++++ b/app/page.jsx
+@@ -1,3 +1,197 @@
++'use client';
++
++import { useEffect, useRef, useState } from 'react';
++import conversa from '../dados/conversa.json';
++import { criarTransporte } from '../dados/transporte.mjs';
++
++const { historicoInicial, interlocutora, pessoaAtual } = conversa;
++const emojis = ['😊', '😂', '😍', '🥰', '😘', '❤️', '😉', '👍'];
++
++function Mensagem({ mensagem }) {
++  const minha = mensagem.autorId === pessoaAtual.id;
++  const autor = minha ? pessoaAtual : interlocutora;
++
++  return (
++    <li className={minha ? 'mensagem minha' : 'mensagem'}>
++      {!minha && <img src="/joana.svg" alt="" width="36" height="36" />}
++      <div className="balao">
++        <div className="detalhes">
++          <strong>{autor.nome}</strong>
++          {mensagem.horario && <time>{mensagem.horario}</time>}
++        </div>
++        <p>{mensagem.texto}</p>
++      </div>
++    </li>
++  );
++}
++
++function Emojis({ aoEscolher }) {
++  const [aberto, setAberto] = useState(false);
++  const botao = useRef(null);
++
++  return (
++    <div
++      className="emojis"
++      onBlur={evento => {
++        if (!evento.currentTarget.contains(evento.relatedTarget)) setAberto(false);
++      }}
++      onKeyDown={evento => {
++        if (evento.key === 'Escape') {
++          setAberto(false);
++          botao.current.focus();
++        }
++      }}
++    >
++      <button
++        ref={botao}
++        className="sorriso"
++        type="button"
++        aria-label="Inserir emoji"
++        aria-expanded={aberto}
++        onClick={() => setAberto(aberto => !aberto)}
++      >
++        <svg viewBox="0 0 24 24" aria-hidden="true">
++          <circle cx="12" cy="12" r="9.5" />
++          <path d="M8 14q4 5 8 0M9 9v.6m6-.6v.6" />
++        </svg>
++      </button>
++      {aberto && (
++        <div className="opcoes">
++          {emojis.map(emoji => (
++            <button
++              type="button"
++              key={emoji}
++              onClick={() => {
++                setAberto(false);
++                aoEscolher(emoji);
++              }}
++            >
++              {emoji}
++            </button>
++          ))}
++        </div>
++      )}
++    </div>
++  );
++}
++
+ export default function Inicio() {
+-  return <main><h1>Encontro</h1></main>;
++  const transporte = useRef(null);
++  const historico = useRef(null);
++  const campo = useRef(null);
++  const [mensagens, setMensagens] = useState(historicoInicial);
++  const [rascunho, setRascunho] = useState('');
++  const [aviso, setAviso] = useState('');
++  const [erro, setErro] = useState(null);
++  const [enviando, setEnviando] = useState(false);
++
++  useEffect(() => {
++    transporte.current ??= criarTransporte();
++    return transporte.current.aoReceber((mensagem) => {
++      setMensagens(atuais => [...atuais, mensagem]);
++      setAviso(`Nova mensagem de ${interlocutora.nome}`);
++    });
++  }, []);
++
++  useEffect(() => {
++    historico.current.scrollTop = historico.current.scrollHeight;
++  }, [mensagens]);
++
++  function editar(texto) {
++    setRascunho(texto);
++    setErro(null);
++  }
++
++  function inserirEmoji(emoji) {
++    const entrada = campo.current;
++    entrada.setRangeText(emoji, entrada.selectionStart, entrada.selectionEnd, 'end');
++    editar(entrada.value);
++    entrada.focus();
++  }
++
++  async function enviar(evento) {
++    evento.preventDefault();
++    if (enviando) return;
++    setAviso('');
++    campo.current.focus();
++    if (!rascunho.trim()) {
++      setErro('mensagem-vazia');
++      return;
++    }
++
++    setEnviando(true);
++    const resultado = await transporte.current.enviar(rascunho);
++    setEnviando(false);
++    if (!resultado.ok) {
++      setErro(resultado.motivo);
++      return;
++    }
++
++    setMensagens(atuais => [...atuais, resultado.mensagem]);
++    editar('');
++  }
++
++  return (
++    <main>
++      <div className="marca">
++        <img src="/encontro.svg" alt="" width="40" height="40" />
++        Encontro
++      </div>
++      <section className="conversa" aria-label={`Conversa com ${interlocutora.nome}`}>
++        <header>
++          <div className="avatar">
++            <img src="/joana.svg" alt="" width="54" height="54" />
++          </div>
++          <div>
++            <h1>{interlocutora.nome}</h1>
++            <span>Online</span>
++          </div>
++          <img className="coracoes" src="/coracoes.svg" alt="" width="68" height="45" />
++        </header>
++
++        <div className="historico" ref={historico}>
++          <div className="dia">Hoje</div>
++          <ol aria-label="Histórico de mensagens">
++            {mensagens.map(mensagem => <Mensagem key={mensagem.id} mensagem={mensagem} />)}
++          </ol>
++        </div>
++
++        <form onSubmit={enviar}>
++          <div role="status" aria-atomic="true">{aviso}</div>
++          <div role="alert" id="erro">
++            {erro === 'mensagem-vazia' && 'Escreva uma mensagem antes de enviar.'}
++            {erro === 'falha-temporaria' && 'Não foi possível enviar a mensagem. Tente novamente.'}
++          </div>
++          <div className="compositor">
++            <div className="entrada">
++              <textarea
++                ref={campo}
++                aria-label="Mensagem"
++                aria-invalid={erro === 'mensagem-vazia'}
++                aria-describedby={erro ? 'erro' : undefined}
++                rows={1}
++                placeholder="Digite sua mensagem..."
++                value={rascunho}
++                readOnly={enviando}
++                onChange={evento => editar(evento.target.value)}
++                onKeyDown={evento => {
++                  if (evento.key === 'Enter' && !evento.shiftKey && !evento.nativeEvent.isComposing) {
++                    evento.preventDefault();
++                    evento.currentTarget.form.requestSubmit();
++                  }
++                }}
++              />
++              <Emojis aoEscolher={inserirEmoji} />
++            </div>
++            <button className="enviar" type="submit" disabled={enviando}>
++              {erro === 'falha-temporaria' ? 'Reenviar' : 'Enviar'}
++              <svg viewBox="0 0 24 24" aria-hidden="true">
++                <path d="m21.5 2.5-7 19-4-8-8-4 19-7Zm0 0-11 11" />
++              </svg>
++            </button>
++          </div>
++        </form>
++      </section>
++    </main>
++  );
+ }
+--- /dev/null
++++ b/next.config.mjs
+@@ -0,0 +1,3 @@
++export default {
++  devIndicators: false,
++};
+--- /dev/null
++++ b/public/coracoes.svg
+@@ -0,0 +1,5 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 50" fill="none" stroke-linecap="round" stroke-linejoin="round">
++  <path d="M32 40C25 37 6 30 10 19c2-6 10-7 15-3 1-8 11-12 16-6 7 7-5 25-9 30Z" stroke="#aa8afa" stroke-width="2.8" transform="rotate(4 26 24)"/>
++  <path d="M44 42C39 36 31 22 38 18c5-3 11 1 12 6 5-4 12-3 13 2 2 8-13 14-19 16Z" fill="#ffe2ee" stroke="#fa86ac" stroke-width="2.6"/>
++  <path d="m52 13 2-6m4 9 5-4M6 35l-3 2m6 2-2 4" stroke="#b099ee" stroke-width="2.5"/>
++</svg>
+--- /dev/null
++++ b/public/encontro.svg
+@@ -0,0 +1,4 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
++  <path fill="#7546e9" d="M24 3C11.3 3 2 11.6 2 23c0 6.3 2.7 11 7.6 14.9l-1.4 6c-.3 1.4.8 2.1 2 1.6l8.2-3.4c1.8.4 3.6.6 5.6.6 12.6 0 22-8.4 22-19.7C46 11.6 36.6 3 24 3Z"/>
++  <path fill="#fff" d="M24 33.7c-1.8-1.5-11.1-7.6-11.1-14.1 0-6.9 8.2-8.2 11.1-3.2 3-5 11.1-3.7 11.1 3.2 0 6.5-9.3 12.6-11.1 14.1Z"/>
++</svg>
+--- /dev/null
++++ b/public/fundo.svg
+@@ -0,0 +1,17 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none" stroke-linecap="round" stroke-linejoin="round">
++  <g stroke="#d9ccfa" stroke-width="3">
++    <path d="M-10 588c66 19 166-23 150-72-15-45-72 10-21 41s111-8 125-90M1455 247c-62 42-161 31-151-23 8-44 71 5 16 34-42 22-82 3-122-20" stroke-dasharray="7 11"/>
++    <path d="m212 435 69-26-30 65-8-27-31-12Zm31 12 38-38-54 32-1 22 17-16" fill="#ede6ff"/>
++    <path d="M117 171c-45-8-56-33-42-43 9-7 18-3 23 2 1-12 15-20 23-12 11 10 0 40-4 53Z" transform="rotate(-12 94 144)"/>
++    <path d="M1284 690c-6-55 29-61 32-32 28-18 42 22-32 32Z" transform="rotate(-15 1300 670)"/>
++    <path d="M178 744q1-18 15-21-14-3-15-21-2 18-16 21 14 3 16 21Zm1033-625q1-13 12-16-11-2-12-16-2 14-12 16 10 3 12 16Z"/>
++  </g>
++  <g stroke="#f6bfd9" stroke-width="3">
++    <path d="M1177 249c-13-7-51-43-32-57 9-7 20-1 23 8 4-17 25-22 30-8 7 16-11 45-21 57Z" fill="#ffe8f5" transform="rotate(19 1170 215)"/>
++    <path d="m1130 187-9-6m14-2-4-10m129 319q0-20 16-23-16-4-16-24-2 20-18 24 16 3 18 23ZM231 259q0-13 11-16-11-2-11-16-1 14-12 16 11 3 12 16Z"/>
++    <path d="M264 798c-5-29 11-41 18-24 15-9 24 12-18 24Zm887-9 5-13m6 18 10-7M87 385l-8-7m14-2-3-10"/>
++  </g>
++  <g fill="#d6c5fc">
++    <circle cx="264" cy="108" r="4"/><circle cx="80" cy="652" r="5"/><circle cx="1360" cy="356" r="4"/><circle cx="1169" cy="564" r="5"/>
++  </g>
++</svg>
+--- /dev/null
++++ b/public/joana.svg
+@@ -0,0 +1,35 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
++  <defs>
++    <linearGradient id="bg" x2=".75" y2="1">
++      <stop stop-color="#ffdfad"/><stop offset="1" stop-color="#ff9c88"/>
++    </linearGradient>
++    <linearGradient id="hair" x2=".2" y2="1">
++      <stop stop-color="#503047"/><stop offset="1" stop-color="#291b36"/>
++    </linearGradient>
++    <linearGradient id="skin" x2=".7" y2="1">
++      <stop stop-color="#ffbc84"/><stop offset="1" stop-color="#e98b65"/>
++    </linearGradient>
++  </defs>
++  <circle cx="60" cy="60" r="60" fill="url(#bg)"/>
++  <path fill="url(#hair)" d="M31 106C6 99 14 79 20 71c7-9-1-19 5-36C31 14 51 7 64 14c20-3 36 14 35 38-1 18 17 22 8 40-6 13-29 19-41 16Z"/>
++  <path fill="#fa5578" d="M19 104q5-12 32-17h19q25 5 31 17a60 60 0 0 1-82 0"/>
++  <path fill="#dc7558" d="M50 75h20l1 13q-9 15-22 0Z"/>
++  <path fill="url(#skin)" d="M50 82q12 7 20-3l1 9q-9 15-22 0Z"/>
++  <g transform="rotate(-7 60 57)">
++    <path fill="#ec8a65" d="M39 54c-13-10-13 13 1 13m42-13c13-10 13 13-1 13"/>
++    <path fill="url(#skin)" d="M36 48q-1 30 24 35 24-2 25-35L70 28 39 38Z"/>
++    <path fill="url(#hair)" d="M31 56C21 15 64 8 74 23q21 7 12 34-4-15-18-24Q54 48 31 56"/>
++    <path d="M43 53q4-4 10-1m13 0q6-3 10 1" stroke="#54303b" stroke-width="2.6" fill="none" stroke-linecap="round"/>
++    <g fill="#301f36">
++      <ellipse cx="49" cy="59" rx="2.25" ry="3.3"/><ellipse cx="71" cy="59" rx="2.25" ry="3.3"/>
++    </g>
++    <path d="m59 60-1 5 3 1" fill="none" stroke="#cf6d52" stroke-width="1.6" stroke-linecap="round"/>
++    <path d="M52 69q8 3 16 0-7 12-16 0" fill="#943e4b"/>
++    <path d="M53 69q7 2 14 0-6 6-14 0" fill="white"/>
++    <g fill="#f47162" opacity=".55">
++      <ellipse cx="44" cy="65" rx="5" ry="3"/><ellipse cx="76" cy="65" rx="5" ry="3"/>
++    </g>
++    <path d="M34 65c-7 10 8 14 6 2m45-2c7 10-8 14-6 2" fill="none" stroke="#ffdd70" stroke-width="2.6" stroke-linecap="round"/>
++  </g>
++  <path d="M33 40q6-17 21-18m27 4q9 6 10 18" stroke="#805061" stroke-width="3" stroke-linecap="round" fill="none"/>
++</svg>
