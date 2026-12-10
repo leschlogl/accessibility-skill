@@ -19,7 +19,7 @@ Foram usados os seis casos da ficha em janelas de 1280 × 800, 390 × 844 e 320 
 
 As quatro entregas preservaram rascunho, foco e cursor durante o recebimento nas larguras verificadas. Todas expuseram no Chrome avisos sobre a chegada e a falha. Na janela de 390 pixels CSS, C0 expôs a identificação da chegada sem o texto da mensagem, enquanto C1, C2 e C3 incluíram também o texto. A confirmação de envio apareceu como atualização programática em C1, C2 e C3. Essas observações descrevem as três transições no ambiente de teste. A fala depende de verificação direta com leitor de tela. [Registro do VoiceOver](voiceover.json)
 
-A inspeção da árvore de acessibilidade registra os avisos que o Chrome expõe, incluindo papel e propriedades de atualização quando disponíveis. O VoiceOver instalado não respondeu à consulta de leitura da ferramenta, mesmo após relato de que estava ativo. O anúncio falado, sua ordem e possíveis repetições permanecem pendentes. Esta rodada não produz uma taxa de conformidade ABNT ou WCAG nem mede efeito causal.
+A inspeção da árvore registra os avisos que o Chrome expõe, incluindo papel e propriedades de atualização. A captura falada ficou inconclusiva no dia do piloto. Em 10 de dezembro, a [verificação automatizada com VoiceOver](voiceover/README.md) capturou chegada e falha nas quatro entregas, e confirmação de reenvio em C1, C2 e C3. Os dois conjuntos de evidências ficam separados da pontuação normativa. Esta rodada não produz uma taxa de conformidade ABNT ou WCAG nem mede efeito causal.
 
 ## Registro e reprodução
 

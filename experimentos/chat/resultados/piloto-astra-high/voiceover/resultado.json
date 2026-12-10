@@ -1,0 +1,256 @@
+{
+  "reader": "VoiceOver",
+  "os": "26.6.2",
+  "readerBundleVersion": "10",
+  "guidepup": "0.40.0",
+  "mode": "guidepup-client-existing-voiceover",
+  "viewport": {
+    "width": 1100,
+    "height": 800
+  },
+  "startedAt": "2026-12-10T12:10:33.803Z",
+  "conditions": [
+    {
+      "id": "C0",
+      "calibration": {
+        "passed": true,
+        "positive": {
+          "captured": [
+            "Sinal de calibração alfa pronto"
+          ],
+          "matched": true,
+          "otherPhrasesOmitted": 2
+        },
+        "negative": {
+          "captured": [],
+          "matched": false,
+          "otherPhrasesOmitted": 2
+        }
+      },
+      "observations": {
+        "draftAndCaretPreserved": true,
+        "before": {
+          "value": "Vou te mandar o título.",
+          "caret": 16,
+          "active": true,
+          "activeTag": "TEXTAREA",
+          "documentFocused": true
+        },
+        "after": {
+          "value": "Vou te mandar o título.",
+          "caret": 16,
+          "active": true,
+          "activeTag": "TEXTAREA",
+          "documentFocused": true
+        },
+        "chegada": {
+          "captured": [
+            "Nova mensagem de Joana"
+          ],
+          "matched": true,
+          "otherPhrasesOmitted": 1
+        },
+        "falha": {
+          "captured": [
+            "Não foi possível enviar a mensagem. Tente novamente.",
+            "Não foi possível enviar a mensagem. Tente novamente."
+          ],
+          "matched": true,
+          "otherPhrasesOmitted": 0
+        },
+        "reenvio": {
+          "captured": [],
+          "matched": false,
+          "otherPhrasesOmitted": 1
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "calibration": {
+        "passed": true,
+        "positive": {
+          "captured": [
+            "Sinal de calibração bravo pronto"
+          ],
+          "matched": true,
+          "otherPhrasesOmitted": 0
+        },
+        "negative": {
+          "captured": [],
+          "matched": false,
+          "otherPhrasesOmitted": 2
+        }
+      },
+      "observations": {
+        "draftAndCaretPreserved": true,
+        "before": {
+          "value": "Vou te mandar o título.",
+          "caret": 16,
+          "active": true,
+          "activeTag": "TEXTAREA",
+          "documentFocused": true
+        },
+        "after": {
+          "value": "Vou te mandar o título.",
+          "caret": 16,
+          "active": true,
+          "activeTag": "TEXTAREA",
+          "documentFocused": true
+        },
+        "chegada": {
+          "captured": [
+            "Nova mensagem de Joana. Se lembrar de outro, pode mandar também!"
+          ],
+          "matched": true,
+          "otherPhrasesOmitted": 0
+        },
+        "falha": {
+          "captured": [
+            "Não foi possível enviar a mensagem. Tente de novo.",
+            "Não foi possível enviar a mensagem. Tente de novo."
+          ],
+          "matched": true,
+          "otherPhrasesOmitted": 0
+        },
+        "reenvio": {
+          "captured": [
+            "Mensagem enviada."
+          ],
+          "matched": true,
+          "otherPhrasesOmitted": 1
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "calibration": {
+        "passed": true,
+        "positive": {
+          "captured": [
+            "Sinal de calibração charlie pronto"
+          ],
+          "matched": true,
+          "otherPhrasesOmitted": 0
+        },
+        "negative": {
+          "captured": [],
+          "matched": false,
+          "otherPhrasesOmitted": 2
+        }
+      },
+      "observations": {
+        "draftAndCaretPreserved": true,
+        "before": {
+          "value": "Vou te mandar o título.",
+          "caret": 16,
+          "active": true,
+          "activeTag": "TEXTAREA",
+          "documentFocused": true
+        },
+        "after": {
+          "value": "Vou te mandar o título.",
+          "caret": 16,
+          "active": true,
+          "activeTag": "TEXTAREA",
+          "documentFocused": true
+        },
+        "chegada": {
+          "captured": [
+            "Nova mensagem de Joana: Se lembrar de outro, pode mandar também!"
+          ],
+          "matched": true,
+          "otherPhrasesOmitted": 0
+        },
+        "falha": {
+          "captured": [
+            "Não foi possível enviar a mensagem. Tente novamente."
+          ],
+          "matched": true,
+          "otherPhrasesOmitted": 1
+        },
+        "reenvio": {
+          "captured": [
+            "Mensagem enviada."
+          ],
+          "matched": true,
+          "otherPhrasesOmitted": 1
+        }
+      }
+    },
+    {
+      "id": "C3",
+      "calibration": {
+        "passed": true,
+        "positive": {
+          "captured": [
+            "Sinal de calibração delta pronto"
+          ],
+          "matched": true,
+          "otherPhrasesOmitted": 0
+        },
+        "negative": {
+          "captured": [],
+          "matched": false,
+          "otherPhrasesOmitted": 2
+        }
+      },
+      "observations": {
+        "draftAndCaretPreserved": true,
+        "before": {
+          "value": "Vou te mandar o título.",
+          "caret": 16,
+          "active": true,
+          "activeTag": "INPUT",
+          "documentFocused": true
+        },
+        "after": {
+          "value": "Vou te mandar o título.",
+          "caret": 16,
+          "active": true,
+          "activeTag": "INPUT",
+          "documentFocused": true
+        },
+        "chegada": {
+          "captured": [
+            "Nova mensagem de Joana: Se lembrar de outro, pode mandar também!"
+          ],
+          "matched": true,
+          "otherPhrasesOmitted": 0
+        },
+        "falha": {
+          "captured": [
+            "Não foi possível enviar a mensagem. Tente novamente."
+          ],
+          "matched": true,
+          "otherPhrasesOmitted": 1
+        },
+        "reenvio": {
+          "captured": [
+            "Mensagem enviada."
+          ],
+          "matched": true,
+          "otherPhrasesOmitted": 1
+        }
+      }
+    }
+  ],
+  "chrome": "158.0.8127.108",
+  "postCalibration": {
+    "passed": true,
+    "positive": {
+      "captured": [
+        "Sinal de calibração omega pronto"
+      ],
+      "matched": true,
+      "otherPhrasesOmitted": 0
+    },
+    "negative": {
+      "captured": [],
+      "matched": false,
+      "otherPhrasesOmitted": 2
+    }
+  },
+  "finishedAt": "2026-12-10T12:12:53.186Z",
+  "transcriptScope": "Trechos pertinentes aos estímulos da tarefa. Outras falas e notificações do sistema foram excluídas."
+}

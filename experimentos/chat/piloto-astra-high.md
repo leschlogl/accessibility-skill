@@ -21,4 +21,4 @@ No piloto anterior, [o JSON de descoberta](../descoberta/resultados/piloto-astra
 
 ## Rodada realizada
 
-As quatro condições foram executadas em 7 de dezembro de 2026. A [ficha de resultados](resultados/piloto-astra-high/README.md) reúne o registro por execução, o código e a avaliação automatizada. O teste da fala do VoiceOver permanece pendente.
+As quatro condições foram executadas em 7 de dezembro de 2026. A [ficha de resultados](resultados/piloto-astra-high/README.md) reúne o registro por execução, o código e a avaliação automatizada. A [verificação da fala com VoiceOver](resultados/piloto-astra-high/voiceover/README.md) foi realizada em 10 de dezembro de 2026 com as mesmas entregas.
